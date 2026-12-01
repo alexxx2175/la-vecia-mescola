@@ -686,20 +686,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-11-28__natale_al_forte_a_rivoli_veronese",
-    "title": "“Natale al Forte” a Rivoli Veronese",
-    "date": "2026-11-28",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/natale-al-forte-a-rivoli-veronese/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/natale-al-forte-600x338.jpg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-11-28_lazise_on_ice",
     "title": "Lazise On Ice",
     "date": "2026-11-28",
@@ -714,6 +700,34 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-11-28__natale_al_forte_a_rivoli_veronese",
+    "title": "“Natale al Forte” a Rivoli Veronese",
+    "date": "2026-11-28",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-al-forte-a-rivoli-veronese/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/natale-al-forte-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-11-29__dicembre_lupatotino_il_natale_san_giova",
+    "title": "“Dicembre Lupatotino”: il Natale San Giovanni Lupatoto",
+    "date": "2026-11-29",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-san-giovanni-lupatoto/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/dicembre-lupatotino-2026-600x338.jpg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-11-29_festa_del_mandorlato_di_cologna_veneta",
     "title": "Festa del Mandorlato di Cologna Veneta",
     "date": "2026-11-29",
@@ -725,48 +739,6 @@
     "url": "https://www.cittadiverona.it/eventi/festa-del-mandorlato-di-cologna-veneta/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2025/11/festa-del-mandorlato-cologna-veneta-2026-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-11-30__soul_legacy_a_celebration_of_soul_and_r",
-    "title": "“Soul Legacy - A celebration of soul and R&B” al Teatro Nuovo di Verona",
-    "date": "2026-11-30",
-    "time": "",
-    "type": "Concerti",
-    "venue_type": "Concerti",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/soul-legacy-concerto-teatro-nuovo-30-novembre-2026.html",
-    "buy_url": null,
-    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/48637082486040/locandina-2026-soul-legacy-a-celebration-of-soul-and-r-b-2.jpg",
-    "category": "concerti_pop"
-  },
-  {
-    "id": "cittadiverona_2026-11-30_calendario_di_musica_live_a_verona_e_pro",
-    "title": "Calendario di musica live a Verona e provincia",
-    "date": "2026-11-30",
-    "time": "",
-    "type": "Musica dal vivo",
-    "venue_type": "Musica dal vivo",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/calendario-musica-live-verona/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2023/01/crowd-at-live-concert-music-festival-2022-08-18-06-14-51-utc-scaled-e1673186395743-600x338.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "cittadiverona_2026-11-30__soul_legacy_un_viaggio_tra_le_grandi_le",
-    "title": "“Soul Legacy”: un viaggio tra le grandi leggende del Soul e dell’R&B al Teatro Nuovo",
-    "date": "2026-11-30",
-    "time": "",
-    "type": "Concerti",
-    "venue_type": "Concerti",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/soul-legacy-viaggio-grandi-leggende-soul-rb/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Soul-Legacy-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -858,13 +830,13 @@
     "title": "\"Rosencrantz e Guildenstern sono morti\" al Teatro Astra con Francesco Pannofino",
     "date": "2026-12-05",
     "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
+    "type": "Teatri",
+    "venue_type": "Teatri",
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/rosencrantz-guildenstern-sono-morti-teatro-astra-4-5-dicembre-2026.html",
     "buy_url": null,
-    "image": null,
+    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/35633979681300/22rosencrantz-e-guildenstern-sono-morti-22-al-teatro-astra-con-francesco-pannofino-foto-ufficio-stampa-teatro-astra.jpg",
     "category": "cultura"
   },
   {
@@ -994,6 +966,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-05_natale_a_soave_al_parco_della_rimembranz",
+    "title": "Natale a Soave al Parco della Rimembranza",
+    "date": "2026-12-05",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-soave/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/soave-christmas-park-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-05__abc_del_natale_al_teatro_peroni",
     "title": "“ABC del Natale” al Teatro Peroni",
     "date": "2026-12-05",
@@ -1022,20 +1008,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-05_spettacolo_interattivo_su_quiz_domande_e",
-    "title": "Spettacolo interattivo su quiz, domande e domandieri “A domanda rispondo” al Dim",
-    "date": "2026-12-05",
-    "time": "",
-    "type": "Teatro",
-    "venue_type": "Teatro",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/spettacolo-interattivo-quiz-domande-domandieri-domanda-rispondo/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/A-domanda-rispondo-600x338.jpg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-05__buon_compleanno_una_commedia_di_massimo",
     "title": "“Buon Compleanno”: una commedia di Massimo Meneghini al Teatro Blu",
     "date": "2026-12-05",
@@ -1047,6 +1019,20 @@
     "url": "https://www.cittadiverona.it/eventi/buon-compleanno-commedia-massimo-meneghini/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Buon-compleanno-commedia-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-05_spettacolo_interattivo_su_quiz_domande_e",
+    "title": "Spettacolo interattivo su quiz, domande e domandieri “A domanda rispondo” al Dim",
+    "date": "2026-12-05",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/spettacolo-interattivo-quiz-domande-domandieri-domanda-rispondo/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/A-domanda-rispondo-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1288,6 +1274,34 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-11_torneo_di_scacchi_di_natale_univr",
+    "title": "Torneo di Scacchi di Natale UniVR",
+    "date": "2026-12-11",
+    "time": "",
+    "type": "Eventi Sportivi",
+    "venue_type": "Eventi Sportivi",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/torneo-scacchi-natale-univr/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Torneo-Scacchi-di-Natale-UniVR-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-13_concerto_di_natale_a_432_hz",
+    "title": "Concerto di Natale a 432 Hz",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Concerti",
+    "venue_type": "Concerti",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/concerto-natale-432-hz/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Concerto-Natale-13-dicembre-Merysse-600x338.jpg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-18_seminario_gratuito_ma_chi_te_l_ha_detto_",
     "title": "Seminario gratuito “Ma chi te l’ha detto?”",
     "date": "2026-12-18",
@@ -1481,6 +1495,20 @@
     "url": "https://www.cittadiverona.it/eventi/de-andre-la-storia-al-teatro-nuovo-di-verona/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2025/09/de-andre-storia-anime-salve-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-10_mercatini_di_natale_eventi_e_pista_di_pa",
+    "title": "Mercatini di Natale, eventi e pista di pattinaggio: “La Favola di San Bonifacio”",
+    "date": "2027-01-10",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/mercatini-natale-favola-san-bonifacio-20-novembre-2026-10-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
     "category": "cultura"
   },
   {
