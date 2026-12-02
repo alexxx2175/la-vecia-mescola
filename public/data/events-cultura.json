@@ -658,20 +658,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-11-27_abendmusiken_2026_tre_concerti_a_verona_",
-    "title": "Abendmusiken 2026: tre concerti a Verona dedicati a San Francesco d’Assisi",
-    "date": "2026-11-27",
-    "time": "",
-    "type": "Concerti",
-    "venue_type": "Concerti",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/abendmusiken-concerti-verona-dedicati-san-francesco-assisi/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Abendmusiken-600x338.jpg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-11-28_natale_a_bussolengo",
     "title": "Natale a Bussolengo",
     "date": "2026-11-28",
@@ -742,31 +728,17 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-01_crea_i_tuoi_sottotazza_natalizi_in_macra",
-    "title": "Crea i tuoi sottotazza natalizi in macramè",
+    "id": "cittadiverona_2026-12-01_calendario_dell_avvento_torna_in_piazza_",
+    "title": "Calendario dell’Avvento torna in Piazza dei Signori",
     "date": "2026-12-01",
     "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/sottotazza-natalizi-macrame-1-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "cittadiverona_2026-12-01_conferenza_come_educare_alla_biodiversit",
-    "title": "Conferenza “Come educare alla biodiversità”",
-    "date": "2026-12-01",
-    "time": "",
-    "type": "Convegni",
-    "venue_type": "Convegni",
+    "type": "Natale",
+    "venue_type": "Natale",
     "location": "Verona",
     "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/conferenza-come-educare-alla-biodiversita/",
+    "url": "https://www.cittadiverona.it/eventi/calendario-avvento-torna-piazza-signori/",
     "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Come-educare-alla-biodiversita-600x338.jpg",
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/calendario-avvento-piazza-dei-signori-1-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -781,6 +753,20 @@
     "url": "https://www.veronasera.it/eventi/armocromia-gioiello-ceramico-3-dicembre-2026.html",
     "buy_url": null,
     "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-03_natale_a_legnago",
+    "title": "Natale a Legnago",
+    "date": "2026-12-03",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-a-legnago/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2012/12/natale-legnago-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -830,13 +816,13 @@
     "title": "\"Rosencrantz e Guildenstern sono morti\" al Teatro Astra con Francesco Pannofino",
     "date": "2026-12-05",
     "time": "",
-    "type": "Teatri",
-    "venue_type": "Teatri",
+    "type": "Evento",
+    "venue_type": "Evento",
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/rosencrantz-guildenstern-sono-morti-teatro-astra-4-5-dicembre-2026.html",
     "buy_url": null,
-    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/35633979681300/22rosencrantz-e-guildenstern-sono-morti-22-al-teatro-astra-con-francesco-pannofino-foto-ufficio-stampa-teatro-astra.jpg",
+    "image": null,
     "category": "cultura"
   },
   {
@@ -938,20 +924,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-05_crea_la_tua_tote_bag_al_museo_laboratori",
-    "title": "Crea la tua tote bag al museo: laboratorio di stampa al Museo Miniscalchi-Erizzo",
-    "date": "2026-12-05",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/tote-bag-museo-laboratorio-stampa-5-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "veronasera_2026-12-05_incenso_tarocchi_workshop_creativo",
     "title": "Incenso & tarocchi | Workshop creativo",
     "date": "2026-12-05",
@@ -961,6 +933,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/incenso-tarocchi-workshop-5-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-05_crea_la_tua_tote_bag_al_museo_laboratori",
+    "title": "Crea la tua tote bag al museo: laboratorio di stampa al Museo Miniscalchi-Erizzo",
+    "date": "2026-12-05",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/tote-bag-museo-laboratorio-stampa-5-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1005,6 +991,20 @@
     "url": "https://www.cittadiverona.it/eventi/cene-spettacolo-al-teatro-ristori/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2023/11/Cene-spettacolo-Ristori-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-05__falstaff_l_arte_di_farla_franca_con_emi",
+    "title": "“Falstaff – L’arte di farla franca” con Emilio Solfrizzi al Salieri di Legnago",
+    "date": "2026-12-05",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/falstaff-l-arte-farla-franca-emilio-solfrizzi/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/arte-di-farla-franca-con-Emilio-Solfrizzi-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1218,6 +1218,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-08_festa_del_puoto_a_selva_di_progno",
+    "title": "Festa del Puoto a Selva di Progno",
+    "date": "2026-12-08",
+    "time": "",
+    "type": "Sagre",
+    "venue_type": "Sagre",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/festa-del-puoto-a-selva-di-progno/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/11/festa-del-puoto-2026-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-08__la_vera_storia_di_santa_lucia_tre_appun",
     "title": "“La vera storia di Santa Lucia”: tre appuntamenti a Verona per grandi e piccini",
     "date": "2026-12-08",
@@ -1288,6 +1302,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-12_babbi_natale_in_moto_a_legnago",
+    "title": "Babbi Natale in moto a Legnago",
+    "date": "2026-12-12",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/babbi-natale-in-moto/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/babbi-natale-in-moto-legnago-2026-600x338.jpg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-13_concerto_di_natale_a_432_hz",
     "title": "Concerto di Natale a 432 Hz",
     "date": "2026-12-13",
@@ -1330,20 +1358,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-22_l_antropologia_visiva_di_joseph_zicchine",
-    "title": "L’antropologia visiva di Joseph Zicchinella sarà al centro di un progetto espositivo organizzato dal Liceo Artistico Statale \"Nani-Boccioni\" di Verona",
-    "date": "2026-12-22",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/antropologia-visiva-joseph-zicchinella-1-22-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-23_south_carolina_mass_choir_al_teatro_nuov",
     "title": "South Carolina Mass Choir al Teatro Nuovo di Verona",
     "date": "2026-12-23",
@@ -1383,6 +1397,20 @@
     "url": "https://www.cittadiverona.it/eventi/abbadream-the-ultimate-abba-tribute-show-al-teatro-nuovo",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2025/11/abba-dream-2026-verona-1-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-31_calendario_di_musica_live_a_verona_e_pro",
+    "title": "Calendario di musica live a Verona e provincia",
+    "date": "2026-12-31",
+    "time": "",
+    "type": "Musica dal vivo",
+    "venue_type": "Musica dal vivo",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/calendario-musica-live-verona/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2023/01/crowd-at-live-concert-music-festival-2022-08-18-06-14-51-utc-scaled-e1673186395743-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1495,20 +1523,6 @@
     "url": "https://www.cittadiverona.it/eventi/de-andre-la-storia-al-teatro-nuovo-di-verona/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2025/09/de-andre-storia-anime-salve-600x338.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-10_mercatini_di_natale_eventi_e_pista_di_pa",
-    "title": "Mercatini di Natale, eventi e pista di pattinaggio: “La Favola di San Bonifacio”",
-    "date": "2027-01-10",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/mercatini-natale-favola-san-bonifacio-20-novembre-2026-10-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
     "category": "cultura"
   },
   {
