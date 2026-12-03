@@ -770,6 +770,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-04_musical_mente_apre_al_camploy_la_rassegn",
+    "title": "Musical-Mente apre al Camploy la rassegna \"Il Mondo che Vorrei\"",
+    "date": "2026-12-04",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/musical-mente-camploy-4-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2026-12-04_banco_del_mutuo_soccorso_in_concerto_a_v",
     "title": "Banco del Mutuo Soccorso in concerto a Verona",
     "date": "2026-12-04",
@@ -910,20 +924,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-05_visita_guidata_a_palazzo_miniscalchi_da_",
-    "title": "Visita guidata a Palazzo Miniscalchi: da casa a museo",
-    "date": "2026-12-05",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/visita-guidata-palazzo-miniscalchi-5-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "veronasera_2026-12-05_incenso_tarocchi_workshop_creativo",
     "title": "Incenso & tarocchi | Workshop creativo",
     "date": "2026-12-05",
@@ -933,6 +933,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/incenso-tarocchi-workshop-5-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-05_visita_guidata_a_palazzo_miniscalchi_da_",
+    "title": "Visita guidata a Palazzo Miniscalchi: da casa a museo",
+    "date": "2026-12-05",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/visita-guidata-palazzo-miniscalchi-5-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1054,13 +1068,13 @@
     "title": "\"ReWine\" a Villa Arvedi",
     "date": "2026-12-06",
     "time": "",
-    "type": "Cibo e Vino",
-    "venue_type": "Cibo e Vino",
+    "type": "Evento",
+    "venue_type": "Evento",
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/rewine-villa-arvedi-5-6-dicembre-2026.html",
     "buy_url": null,
-    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/15654167984341/locandina-2026-fronte-ufficio-stampa-rewine.jpg",
+    "image": null,
     "category": "cultura"
   },
   {
@@ -1068,14 +1082,28 @@
     "title": "L'Olivia Trummer Trio in concerto al Teatro Ristori di Verona",
     "date": "2026-12-06",
     "time": "",
-    "type": "Concerti",
-    "venue_type": "Concerti",
+    "type": "Evento",
+    "venue_type": "Evento",
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/olivia-trummer-trio-concerto-teatro-ristori-6-dicembre-2026.html",
     "buy_url": null,
-    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/20188999214295/olivia-trummer-trio-photo-by-artur-bergart-via-red-blue-music-relations.jpg",
-    "category": "concerti_pop"
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-06_weekend_al_teatro_ristori_cena_spettacol",
+    "title": "Weekend al Teatro Ristori: cena spettacolo e Jazz Club",
+    "date": "2026-12-06",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/spettacoli-ristori-5-6-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
   },
   {
     "id": "veronasera_2026-12-06__il_regalo_di_natale_a_valeggio_sul_minc",
@@ -1176,34 +1204,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-08__natale_al_forte_mercatini_piazza_dei_sa",
-    "title": "“Natale al Forte”: mercatini, Piazza dei Sapori e presepi",
-    "date": "2026-12-08",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/natale-forte-rivoli-mercatino-28-novembre-8-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-08_cologna_veneta_ospita_la_42esima_festa_d",
-    "title": "Cologna Veneta ospita la 42esima Festa del Mandorlato",
-    "date": "2026-12-08",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/festa-mandorlato-cologna-veneta-29-novembre-8-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-08_marcia_del_giocattolo_a_verona",
     "title": "Marcia del Giocattolo a Verona",
     "date": "2026-12-08",
@@ -1258,6 +1258,20 @@
     "buy_url": null,
     "image": null,
     "category": "fiere"
+  },
+  {
+    "id": "veronasera_2026-12-10__alziamo_lo_sguardo_insieme_",
+    "title": "\"Alziamo lo sguardo (insieme)\"",
+    "date": "2026-12-10",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/alziamo-lo-sguardo-insieme-10-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
   },
   {
     "id": "cittadiverona_2026-12-10_webinar_alziamo_lo_sguardo_insieme_",
@@ -1316,6 +1330,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-13__desso_l_mar_verona_ricorda_roberto_puli",
+    "title": "“Desso l’è mar”: Verona ricorda Roberto Puliero",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/desso-l-e-mar-verona-ricorda-roberto-puliero/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/desso-mar-roberto-puliero-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-13_concerto_di_natale_a_432_hz",
     "title": "Concerto di Natale a 432 Hz",
     "date": "2026-12-13",
@@ -1327,6 +1355,20 @@
     "url": "https://www.cittadiverona.it/eventi/concerto-natale-432-hz/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Concerto-Natale-13-dicembre-Merysse-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-17__la_neve_di_william_l_appuntamento_natal",
+    "title": "“La neve di William”, l’appuntamento natalizio di Casa Shakesperare",
+    "date": "2026-12-17",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/la-neve-di-william-appuntamento-natalizio-di-casa-shakesperare/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/la-neve-di-william-2026-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1456,62 +1498,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2027-01-06_natale_a_bardolino_mercatini_e_pista_di_",
-    "title": "Natale a Bardolino: mercatini e pista di pattinaggio sul Lago di Garda",
-    "date": "2027-01-06",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/mercatini-natale-bardolino-21-novembre-2026-6-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-06_valeggio_s_illumina_il_natale_tra_cultur",
-    "title": "Valeggio s'illumina: il Natale tra cultura, spettacoli ed eventi",
-    "date": "2027-01-06",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/valeggio-illumina-natale-22-novembre-2026-6-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-06__natale_in_allegria_a_bussolengo_come_in",
-    "title": "“Natale in allegria. A Bussolengo come in alta quota”: tutti gli eventi in programma",
-    "date": "2027-01-06",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/natale-allegria-festa-bussolengo-28-novembre-2026-6-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-06_un_natale_soave_banchetti_presepi_pista_",
-    "title": "Un Natale Soave: banchetti, presepi, pista di pattinaggio e tradizioni",
-    "date": "2027-01-06",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/natale-soave-mercatini-festa-5-dicembre-2026-6-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2027-01-09_de_andr_la_storia_al_teatro_nuovo_di_ver",
     "title": "De André – La Storia al Teatro Nuovo di Verona",
     "date": "2027-01-09",
@@ -1551,20 +1537,6 @@
     "url": "https://www.cittadiverona.it/eventi/verona-suona-amy-winehouse/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/10/amy-winehouse-verona-600x338.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-17_la_rassegna_internazionale_presepi_dal_m",
-    "title": "La rassegna internazionale \"Presepi dal Mondo\" torna a Verona",
-    "date": "2027-01-17",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/presepi-dal-mondo-19-novembre-2026-17-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
     "category": "cultura"
   },
   {
