@@ -672,20 +672,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-11-28_lazise_on_ice",
-    "title": "Lazise On Ice",
-    "date": "2026-11-28",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/lazise-on-ice/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Lazise-On-Ice-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-11-28__natale_al_forte_a_rivoli_veronese",
     "title": "“Natale al Forte” a Rivoli Veronese",
     "date": "2026-11-28",
@@ -697,6 +683,20 @@
     "url": "https://www.cittadiverona.it/eventi/natale-al-forte-a-rivoli-veronese/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/natale-al-forte-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-11-28_lazise_on_ice",
+    "title": "Lazise On Ice",
+    "date": "2026-11-28",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/lazise-on-ice/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Lazise-On-Ice-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -742,20 +742,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-03_armocromia_e_gioiello_ceramico",
-    "title": "Armocromia e gioiello ceramico",
-    "date": "2026-12-03",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/armocromia-gioiello-ceramico-3-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-03_natale_a_legnago",
     "title": "Natale a Legnago",
     "date": "2026-12-03",
@@ -795,6 +781,20 @@
     "url": "https://www.veronasera.it/eventi/banco-mutuo-soccorso-concerto-verona-4-dicembre-2026.html",
     "buy_url": null,
     "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-04_natale_a_villafranca_di_verona",
+    "title": "Natale a Villafranca di Verona",
+    "date": "2026-12-04",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-a-villafranca-di-verona/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/natale-villafranca-2026-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -882,20 +882,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-05_visita_guidata_verona_esoterica_",
-    "title": "Visita guidata: \"Verona esoterica\"",
-    "date": "2026-12-05",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/verona-esoterica-visita-guidata-5-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "veronasera_2026-12-05_concerto_in_omaggio_a_de_andr_",
     "title": "Concerto in omaggio a De André",
     "date": "2026-12-05",
@@ -905,6 +891,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/concerto-omaggio-de-andre-5-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-05_visita_guidata_verona_esoterica_",
+    "title": "Visita guidata: \"Verona esoterica\"",
+    "date": "2026-12-05",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/verona-esoterica-visita-guidata-5-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -924,20 +924,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-05_incenso_tarocchi_workshop_creativo",
-    "title": "Incenso & tarocchi | Workshop creativo",
-    "date": "2026-12-05",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/incenso-tarocchi-workshop-5-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "veronasera_2026-12-05_visita_guidata_a_palazzo_miniscalchi_da_",
     "title": "Visita guidata a Palazzo Miniscalchi: da casa a museo",
     "date": "2026-12-05",
@@ -947,6 +933,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/visita-guidata-palazzo-miniscalchi-5-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-05_incenso_tarocchi_workshop_creativo",
+    "title": "Incenso & tarocchi | Workshop creativo",
+    "date": "2026-12-05",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/incenso-tarocchi-workshop-5-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -991,6 +991,20 @@
     "url": "https://www.cittadiverona.it/eventi/abc-del-natale/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/abc-del-natale-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-05__strane_storie_il_romanzo_delle_vite_di_",
+    "title": "“Strane storie. Il romanzo delle vite di confine” al Teatro Laboratorio",
+    "date": "2026-12-05",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/strane-storie-romanzo-delle-vite-confine/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Specchia-Caserta-al-Teatro-Laboratorio-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1148,17 +1162,17 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-06_antica_fiera_dei_bogoni_a_sant_andrea",
-    "title": "Antica Fiera dei Bogoni a Sant'Andrea",
+    "id": "cittadiverona_2026-12-06_mercatino_dell_antiquariato_a_verona_in_",
+    "title": "Mercatino dell’Antiquariato a Verona in piazza San Zeno",
     "date": "2026-12-06",
     "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
+    "type": "Mercatini",
+    "venue_type": "Mercatini",
     "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/antica-fiera-bogoni-festa-4-6-dicembre-2026.html",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/mercatino-antiquariato-verona/",
     "buy_url": null,
-    "image": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/10/verona-antiquaria-dicembre-2026-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1173,6 +1187,20 @@
     "url": "https://www.cittadiverona.it/eventi/regalo-di-natale-a-valeggio-sul-mincio/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2025/11/regalo-di-natale-2026-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-06__il_lupo_e_i_sette_capretti_al_teatro_as",
+    "title": "“Il lupo e i sette capretti” al Teatro Astra",
+    "date": "2026-12-06",
+    "time": "",
+    "type": "Eventi per bambini",
+    "venue_type": "Eventi per bambini",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/lupo-sette-capretti/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/casa-dei-7-capretti-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1246,6 +1274,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-08_the_soul_of_christmas_al_teatro_stimate",
+    "title": "The Soul of Christmas al Teatro Stimate",
+    "date": "2026-12-08",
+    "time": "",
+    "type": "Concerti",
+    "venue_type": "Concerti",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/the-soul-of-christmas/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/mario-donatone-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
     "id": "veronafiere_2026-12-10_numisfero",
     "title": "Numisfero",
     "date": "2026-12-10",
@@ -1260,17 +1302,17 @@
     "category": "fiere"
   },
   {
-    "id": "veronasera_2026-12-10__alziamo_lo_sguardo_insieme_",
-    "title": "\"Alziamo lo sguardo (insieme)\"",
+    "id": "cittadiverona_2026-12-10_rassegna_di_teatro_di_figura_baracca_bur",
+    "title": "Rassegna di teatro di figura “Baracca & Burattini” al Centro Culturale 6 Maggio 1848",
     "date": "2026-12-10",
     "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
+    "type": "Eventi per bambini",
+    "venue_type": "Eventi per bambini",
     "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/alziamo-lo-sguardo-insieme-10-dicembre-2026.html",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/rassegna-teatro-figura-baracca-burattini/",
     "buy_url": null,
-    "image": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Baracca-e-Burattini-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1299,6 +1341,20 @@
     "url": "https://www.cittadiverona.it/eventi/buongiorno-ministro-enzo-iacchetti-carlotta-proietti/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Buongiorno-ministro-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-10_ubaldo_pantani_al_teatro_nuovo_di_verona",
+    "title": "Ubaldo Pantani al Teatro Nuovo di Verona",
+    "date": "2026-12-10",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/ubaldo-pantani-verona/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Ubaldo-Pantani-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1414,17 +1470,17 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-27_tornano_i_fantastici_mercatini_di_natale",
-    "title": "Tornano i fantastici Mercatini di Natale a Verona",
+    "id": "cittadiverona_2026-12-27_mercatino_antiquariato_a_valeggio_sul_mi",
+    "title": "Mercatino antiquariato a Valeggio sul Mincio",
     "date": "2026-12-27",
     "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
+    "type": "Mercatini",
+    "venue_type": "Mercatini",
     "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/mercatini-natale-verona-20-novembre-27-dicembre-2026.html",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/mercatino-antiquariato-a-valeggio-sul-mincio/",
     "buy_url": null,
-    "image": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/02/mercatino-antiquariato-valeggio-sul-mincio-2026-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1467,34 +1523,6 @@
     "url": "https://www.cittadiverona.it/eventi/il-lago-dei-cigni-a-verona",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/01/lago-dei-cigni-verona-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-06_i_mercatini_di_natale_a_lazise_atmosfere",
-    "title": "I Mercatini di Natale a Lazise: atmosfere magiche sul Lago di Garda",
-    "date": "2027-01-06",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/mercatini-natale-lazise-21-novembre-2026-6-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-06_natale_a_peschiera_del_garda_2026",
-    "title": "Natale a Peschiera del Garda 2026",
-    "date": "2027-01-06",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/natale-peschiera-del-garda-20-novembre-2026-6-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
     "category": "cultura"
   },
   {
