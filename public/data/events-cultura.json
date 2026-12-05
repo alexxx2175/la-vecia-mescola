@@ -756,34 +756,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-04_musical_mente_apre_al_camploy_la_rassegn",
-    "title": "Musical-Mente apre al Camploy la rassegna \"Il Mondo che Vorrei\"",
-    "date": "2026-12-04",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/musical-mente-camploy-4-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-04_banco_del_mutuo_soccorso_in_concerto_a_v",
-    "title": "Banco del Mutuo Soccorso in concerto a Verona",
-    "date": "2026-12-04",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/banco-mutuo-soccorso-concerto-verona-4-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-04_natale_a_villafranca_di_verona",
     "title": "Natale a Villafranca di Verona",
     "date": "2026-12-04",
@@ -795,6 +767,20 @@
     "url": "https://www.cittadiverona.it/eventi/natale-a-villafranca-di-verona/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/natale-villafranca-2026-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-04_natale_a_castelnuovo_del_garda",
+    "title": "Natale a Castelnuovo del Garda",
+    "date": "2026-12-04",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-castelnuovo-garda/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/xmas-weekend-castelnuovo-del-garda-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1036,20 +1022,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-05__buon_compleanno_una_commedia_di_massimo",
-    "title": "“Buon Compleanno”: una commedia di Massimo Meneghini al Teatro Blu",
-    "date": "2026-12-05",
-    "time": "",
-    "type": "Teatro",
-    "venue_type": "Teatro",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/buon-compleanno-commedia-massimo-meneghini/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Buon-compleanno-commedia-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-05_spettacolo_interattivo_su_quiz_domande_e",
     "title": "Spettacolo interattivo su quiz, domande e domandieri “A domanda rispondo” al Dim",
     "date": "2026-12-05",
@@ -1061,6 +1033,20 @@
     "url": "https://www.cittadiverona.it/eventi/spettacolo-interattivo-quiz-domande-domandieri-domanda-rispondo/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/A-domanda-rispondo-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-05__buon_compleanno_una_commedia_di_massimo",
+    "title": "“Buon Compleanno”: una commedia di Massimo Meneghini al Teatro Blu",
+    "date": "2026-12-05",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/buon-compleanno-commedia-massimo-meneghini/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Buon-compleanno-commedia-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -1143,20 +1129,6 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/madonne-in-castello-visita-6-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-06_winter_wonderland_ceramics",
-    "title": "Winter Wonderland Ceramics",
-    "date": "2026-12-06",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/winter-wonderland-ceramics-6-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1372,6 +1344,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-12_massimo_bubola_e_gli_of_new_trolls_in_co",
+    "title": "Massimo Bubola e gli OF New Trolls in concerto al Teatro Salieri",
+    "date": "2026-12-12",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/massimo-bubola-of-new-trolls-concerto-teatro-salieri-12-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-12_babbi_natale_in_moto_a_legnago",
     "title": "Babbi Natale in moto a Legnago",
     "date": "2026-12-12",
@@ -1386,17 +1372,17 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-13__desso_l_mar_verona_ricorda_roberto_puli",
-    "title": "“Desso l’è mar”: Verona ricorda Roberto Puliero",
+    "id": "veronasera_2026-12-13_musical_rumore_a_ballare_comincia_tu_",
+    "title": "Musical \"Rumore! A ballare comincia tu!\"",
     "date": "2026-12-13",
     "time": "",
-    "type": "Teatro",
-    "venue_type": "Teatro",
+    "type": "Evento",
+    "venue_type": "Evento",
     "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/desso-l-e-mar-verona-ricorda-roberto-puliero/",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/musical-rumore-a-ballare-comincia-tu-12-13-dicembre-2026.html",
     "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/desso-mar-roberto-puliero-600x338.jpeg",
+    "image": null,
     "category": "cultura"
   },
   {
@@ -1411,6 +1397,20 @@
     "url": "https://www.cittadiverona.it/eventi/concerto-natale-432-hz/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Concerto-Natale-13-dicembre-Merysse-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-13__desso_l_mar_verona_ricorda_roberto_puli",
+    "title": "“Desso l’è mar”: Verona ricorda Roberto Puliero",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/desso-l-e-mar-verona-ricorda-roberto-puliero/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/desso-mar-roberto-puliero-600x338.jpeg",
     "category": "cultura"
   },
   {
