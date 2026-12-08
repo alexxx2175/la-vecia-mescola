@@ -784,34 +784,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-07_visita_guidata_a_verona",
-    "title": "Visita guidata a Verona",
-    "date": "2026-12-07",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/visita-guidata-verona-7-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "cittadiverona_2026-12-07_awed_dadda_e_dose_al_teatro_nuovo_di_ver",
-    "title": "Awed, Dadda e Dose al Teatro Nuovo di Verona",
-    "date": "2026-12-07",
-    "time": "",
-    "type": "Teatro",
-    "venue_type": "Teatro",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/awed-dadda-dose-verona/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/09/Awed-Dadda-e-Dose-teatro-nuovo-di-Verona-600x338.jpg",
-    "category": "cultura"
-  },
-  {
     "id": "veronasera_2026-12-08__natale_al_forte_mercatini_piazza_dei_sa",
     "title": "“Natale al Forte”: mercatini, Piazza dei Sapori e presepi",
     "date": "2026-12-08",
@@ -1092,20 +1064,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-13_musical_rumore_a_ballare_comincia_tu_",
-    "title": "Musical \"Rumore! A ballare comincia tu!\"",
-    "date": "2026-12-13",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/musical-rumore-a-ballare-comincia-tu-12-13-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "veronasera_2026-12-13_ciaspolata_guidata_in_lessinia_e_pranzo_",
     "title": "Ciaspolata guidata in Lessinia e pranzo tipico in rifugio",
     "date": "2026-12-13",
@@ -1115,6 +1073,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/ciaspolata-lessinia-pranzo-rifugio-13-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-13_musical_rumore_a_ballare_comincia_tu_",
+    "title": "Musical \"Rumore! A ballare comincia tu!\"",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/musical-rumore-a-ballare-comincia-tu-12-13-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1134,20 +1106,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-13_riflessi_di_natale_mirror_painting_ateli",
-    "title": "Riflessi di Natale - Mirror painting atelier",
-    "date": "2026-12-13",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/riflessi-natale-mirror-painting-atelier-13-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "veronasera_2026-12-13__il_mago_di_oz_",
     "title": "\"Il Mago di Oz\"",
     "date": "2026-12-13",
@@ -1162,15 +1120,15 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-13__la_freccia_azzurra_un_tenero_racconto_d",
-    "title": "\"La freccia azzurra\", un tenero racconto di Natale",
+    "id": "veronasera_2026-12-13_riflessi_di_natale_mirror_painting_ateli",
+    "title": "Riflessi di Natale - Mirror painting atelier",
     "date": "2026-12-13",
     "time": "",
     "type": "Evento",
     "venue_type": "Evento",
     "location": "Verona",
     "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/la-freccia-azzurra-teatro-13-dicembre-2026.html",
+    "url": "https://www.veronasera.it/eventi/riflessi-natale-mirror-painting-atelier-13-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1190,17 +1148,17 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-13__desso_l_mar_verona_ricorda_roberto_puli",
-    "title": "“Desso l’è mar”: Verona ricorda Roberto Puliero",
+    "id": "cittadiverona_2026-12-13__la_piazza_del_natale_e_la_fiera_del_pan",
+    "title": "“La Piazza del Natale” e la Fiera del Pandoro a Monteforte d’Alpone",
     "date": "2026-12-13",
     "time": "",
-    "type": "Teatro",
-    "venue_type": "Teatro",
+    "type": "Natale",
+    "venue_type": "Natale",
     "location": "Verona",
     "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/desso-l-e-mar-verona-ricorda-roberto-puliero/",
+    "url": "https://www.cittadiverona.it/eventi/piazza-natale-fiera-pandoro-monteforte-alpone/",
     "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/desso-mar-roberto-puliero-600x338.jpeg",
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/piazza-di-natale-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1215,6 +1173,34 @@
     "url": "https://www.cittadiverona.it/eventi/concerto-natale-432-hz/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Concerto-Natale-13-dicembre-Merysse-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-13__desso_l_mar_verona_ricorda_roberto_puli",
+    "title": "“Desso l’è mar”: Verona ricorda Roberto Puliero",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/desso-l-e-mar-verona-ricorda-roberto-puliero/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/desso-mar-roberto-puliero-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-15_albero_di_natale_in_macram_",
+    "title": "Albero di Natale in macramè",
+    "date": "2026-12-15",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/albero-natale-macrame-15-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
     "category": "cultura"
   },
   {
@@ -1271,6 +1257,20 @@
     "url": "https://www.cittadiverona.it/eventi/south-carolina-mass-choir-verona/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/South-Carolina-Mass-Choir-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-26_presepe_vivente_a_corso_di_grezzana",
+    "title": "Presepe Vivente a Corso di Grezzana",
+    "date": "2026-12-26",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/presepe-vivente-a-corso-di-grezzana/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2024/11/presepe-vivente-corso-di-grezzana-2026-600x338.jpg",
     "category": "cultura"
   },
   {
