@@ -658,6 +658,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-11-28__un_natale_di_emozioni_a_lazise_col_e_pa",
+    "title": "“Un Natale di Emozioni” a Lazise, Colà e Pacengo",
+    "date": "2026-11-28",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-a-lazise/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/natale-lazise-pacengo-cola-2026-2027-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-11-28_lazise_on_ice",
     "title": "Lazise On Ice",
     "date": "2026-11-28",
@@ -770,20 +784,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-09_al_teatro_centrale_ciacole_risade_e_stor",
-    "title": "Al Teatro Centrale “Ciacole, risade e storie de veronesità” con Giovanni Vit",
-    "date": "2026-12-09",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/giovanni-vit-teatro-centrale-9-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "veronafiere_2026-12-10_numisfero",
     "title": "Numisfero",
     "date": "2026-12-10",
@@ -840,17 +840,17 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-10__alziamo_lo_sguardo_insieme_",
-    "title": "\"Alziamo lo sguardo (insieme)\"",
+    "id": "cittadiverona_2026-12-10_banchetti_di_santa_lucia_a_verona",
+    "title": "Banchetti di Santa Lucia a Verona",
     "date": "2026-12-10",
     "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
+    "type": "Natale",
+    "venue_type": "Natale",
     "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/alziamo-lo-sguardo-insieme-10-dicembre-2026.html",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/banchetti-di-santa-lucia-a-verona/",
     "buy_url": null,
-    "image": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/banchetti-di-santa-lucia-verona-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -882,20 +882,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-10__buongiorno_ministro_con_enzo_iacchetti_",
-    "title": "“Buongiorno, Ministro!” con Enzo Iacchetti e Carlotta Proietti al Teatro Astra",
-    "date": "2026-12-10",
-    "time": "",
-    "type": "Teatro",
-    "venue_type": "Teatro",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/buongiorno-ministro-enzo-iacchetti-carlotta-proietti/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Buongiorno-ministro-600x338.jpg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-10_ubaldo_pantani_al_teatro_nuovo_di_verona",
     "title": "Ubaldo Pantani al Teatro Nuovo di Verona",
     "date": "2026-12-10",
@@ -907,6 +893,20 @@
     "url": "https://www.cittadiverona.it/eventi/ubaldo-pantani-verona/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Ubaldo-Pantani-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-10__buongiorno_ministro_con_enzo_iacchetti_",
+    "title": "“Buongiorno, Ministro!” con Enzo Iacchetti e Carlotta Proietti al Teatro Astra",
+    "date": "2026-12-10",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/buongiorno-ministro-enzo-iacchetti-carlotta-proietti/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Buongiorno-ministro-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -924,20 +924,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-11_percorso_macram_al_centro_senza_centro",
-    "title": "Percorso macramè al Centro senza centro",
-    "date": "2026-12-11",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/percorso-macrame-11-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-11_torneo_di_scacchi_di_natale_univr",
     "title": "Torneo di Scacchi di Natale UniVR",
     "date": "2026-12-11",
@@ -949,6 +935,20 @@
     "url": "https://www.cittadiverona.it/eventi/torneo-scacchi-natale-univr/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Torneo-Scacchi-di-Natale-UniVR-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-11__trib_gospel_singer_a_sostegno_del_proge",
+    "title": "“Tribù Gospel Singer” a sostegno del progetto “Un tuffo nel sogno”",
+    "date": "2026-12-11",
+    "time": "",
+    "type": "Concerti",
+    "venue_type": "Concerti",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/tribu-gospel-singer-a-sostegno-del-progetto-un-tuffo-nel-sogno/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/gospel-tribu-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -1008,6 +1008,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-12_mercatino_dell_antiquariato_a_bussolengo",
+    "title": "Mercatino dell’antiquariato a Bussolengo",
+    "date": "2026-12-12",
+    "time": "",
+    "type": "Mercatini",
+    "venue_type": "Mercatini",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/mercatino-antiquariato-bussolengo/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2024/05/bussolengo-antica-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-12_babbi_natale_in_moto_a_legnago",
     "title": "Babbi Natale in moto a Legnago",
     "date": "2026-12-12",
@@ -1019,6 +1033,20 @@
     "url": "https://www.cittadiverona.it/eventi/babbi-natale-in-moto/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/babbi-natale-in-moto-legnago-2026-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-12_massimo_bubola_of_new_trolls_al_salieri_",
+    "title": "Massimo Bubola & OF New Trolls al Salieri di Legnago",
+    "date": "2026-12-12",
+    "time": "",
+    "type": "Concerti",
+    "venue_type": "Concerti",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/massimo-bubola-of-new-trolls-salieri-legnago/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2023/12/BUBOLA-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1204,6 +1232,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-13_mercatino_antiquariato_a_villafranca_di_",
+    "title": "Mercatino Antiquariato a Villafranca di Verona",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Mercatini",
+    "venue_type": "Mercatini",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/mercatino-antiquariato-villafranca/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2019/02/mercatino-villafranca-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-13__la_piazza_del_natale_e_la_fiera_del_pan",
     "title": "“La Piazza del Natale” e la Fiera del Pandoro a Monteforte d’Alpone",
     "date": "2026-12-13",
@@ -1218,17 +1260,17 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-13__desso_l_mar_verona_ricorda_roberto_puli",
-    "title": "“Desso l’è mar”: Verona ricorda Roberto Puliero",
+    "id": "cittadiverona_2026-12-13_babbo_lake_run_in_marcia_per_la_solidari",
+    "title": "Babbo Lake Run in marcia per la solidarietà verso… il Natale",
     "date": "2026-12-13",
     "time": "",
-    "type": "Teatro",
-    "venue_type": "Teatro",
+    "type": "Natale",
+    "venue_type": "Natale",
     "location": "Verona",
     "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/desso-l-e-mar-verona-ricorda-roberto-puliero/",
+    "url": "https://www.cittadiverona.it/eventi/babbo-lake-run-in-marcia-per-la-solidarieta-verso-il-natale/",
     "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/desso-mar-roberto-puliero-600x338.jpeg",
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2023/11/Babbo-Lake-run-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1243,6 +1285,20 @@
     "url": "https://www.cittadiverona.it/eventi/concerto-natale-432-hz/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Concerto-Natale-13-dicembre-Merysse-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-13__desso_l_mar_verona_ricorda_roberto_puli",
+    "title": "“Desso l’è mar”: Verona ricorda Roberto Puliero",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/desso-l-e-mar-verona-ricorda-roberto-puliero/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/desso-mar-roberto-puliero-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -1269,6 +1325,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/albero-natale-macrame-15-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-17_alessandra_pacilli_presenta_la_settimana",
+    "title": "Alessandra Pacilli presenta “La settimana santa” a Villa Meriggio",
+    "date": "2026-12-17",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/sette-giorni-convento-alessandra-pacilli-settimana-santa-17-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
