@@ -658,20 +658,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-11-28__un_natale_di_emozioni_a_lazise_col_e_pa",
-    "title": "“Un Natale di Emozioni” a Lazise, Colà e Pacengo",
-    "date": "2026-11-28",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/natale-a-lazise/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/natale-lazise-pacengo-cola-2026-2027-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-11-28_lazise_on_ice",
     "title": "Lazise On Ice",
     "date": "2026-11-28",
@@ -683,6 +669,20 @@
     "url": "https://www.cittadiverona.it/eventi/lazise-on-ice/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Lazise-On-Ice-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-11-28__un_natale_di_emozioni_a_lazise_col_e_pa",
+    "title": "“Un Natale di Emozioni” a Lazise, Colà e Pacengo",
+    "date": "2026-11-28",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-a-lazise/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/natale-lazise-pacengo-cola-2026-2027-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -756,6 +756,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-05_natale_a_vigasio",
+    "title": "Natale a Vigasio",
+    "date": "2026-12-05",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-a-vigasio/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Natale-a-vigasio-600x338.jpg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-05_natale_a_soave_al_parco_della_rimembranz",
     "title": "Natale a Soave al Parco della Rimembranza",
     "date": "2026-12-05",
@@ -798,48 +812,6 @@
     "category": "fiere"
   },
   {
-    "id": "veronasera_2026-12-10__buongiorno_ministro_al_teatro_astra_con",
-    "title": "“Buongiorno, Ministro!” al Teatro Astra con Enzo Iacchetti e Carlotta Proietti",
-    "date": "2026-12-10",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/buongiorno-ministro-teatro-astra-10-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-10_secondo_laboratorio_territoriale_del_pro",
-    "title": "Secondo laboratorio territoriale del progetto “Paesaggi dell’abbandono, paesaggi del futuro”",
-    "date": "2026-12-10",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/paesaggi-abbandono-futuro-10-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-10__sicurezza_sul_lavoro_quali_rischi_e_qua",
-    "title": "\"Sicurezza sul lavoro: quali rischi e quali opportunità?\"",
-    "date": "2026-12-10",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/sicurezza-sul-lavoro-convegno-10-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-10_banchetti_di_santa_lucia_a_verona",
     "title": "Banchetti di Santa Lucia a Verona",
     "date": "2026-12-10",
@@ -851,62 +823,6 @@
     "url": "https://www.cittadiverona.it/eventi/banchetti-di-santa-lucia-a-verona/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/banchetti-di-santa-lucia-verona-600x338.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "cittadiverona_2026-12-10_rassegna_di_teatro_di_figura_baracca_bur",
-    "title": "Rassegna di teatro di figura “Baracca & Burattini” al Centro Culturale 6 Maggio 1848",
-    "date": "2026-12-10",
-    "time": "",
-    "type": "Eventi per bambini",
-    "venue_type": "Eventi per bambini",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/rassegna-teatro-figura-baracca-burattini/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Baracca-e-Burattini-600x338.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "cittadiverona_2026-12-10_webinar_alziamo_lo_sguardo_insieme_",
-    "title": "Webinar “Alziamo lo sguardo (insieme)”",
-    "date": "2026-12-10",
-    "time": "",
-    "type": "Online",
-    "venue_type": "Online",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/webinar-alziamo-sguardo-insieme/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/alziamo-lo-sguardo-insieme-600x338.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "cittadiverona_2026-12-10_ubaldo_pantani_al_teatro_nuovo_di_verona",
-    "title": "Ubaldo Pantani al Teatro Nuovo di Verona",
-    "date": "2026-12-10",
-    "time": "",
-    "type": "Teatro",
-    "venue_type": "Teatro",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/ubaldo-pantani-verona/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Ubaldo-Pantani-600x338.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "cittadiverona_2026-12-10__buongiorno_ministro_con_enzo_iacchetti_",
-    "title": "“Buongiorno, Ministro!” con Enzo Iacchetti e Carlotta Proietti al Teatro Astra",
-    "date": "2026-12-10",
-    "time": "",
-    "type": "Teatro",
-    "venue_type": "Teatro",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/buongiorno-ministro-enzo-iacchetti-carlotta-proietti/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Buongiorno-ministro-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -952,15 +868,43 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-12_massimo_bubola_e_gli_of_new_trolls_in_co",
-    "title": "Massimo Bubola e gli OF New Trolls in concerto al Teatro Salieri",
+    "id": "veronasera_2026-12-12_massimo_bubola_festeggia_cinquant_anni_d",
+    "title": "Massimo Bubola festeggia cinquant’anni di carriera al Teatro Salieri con gli OF New Trolls",
     "date": "2026-12-12",
     "time": "",
     "type": "Evento",
     "venue_type": "Evento",
     "location": "Verona",
     "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/massimo-bubola-of-new-trolls-concerto-teatro-salieri-12-dicembre-2026.html",
+    "url": "https://www.veronasera.it/eventi/massimo-bubola-concerto-teatro-salieri-12-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-12_babbi_natale_in_moto_la_sesta_edizione_a",
+    "title": "Babbi Natale in moto: la sesta edizione a Legnago",
+    "date": "2026-12-12",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/babbi-natale-in-moto-12-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-12__preziose_memorie_l_eredit_di_maria_call",
+    "title": "“Preziose Memorie. L’eredità di Maria Callas”",
+    "date": "2026-12-12",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/eredita-maria-callas-12-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1036,6 +980,34 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-12__la_strada_per_la_citt_dei_miracoli_a_po",
+    "title": "“La strada per… La città dei miracoli”: a Porta Palio la vera storia di Santa Lucia",
+    "date": "2026-12-12",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/strada-citta-miracoli-porta-palio-vera-storia-santa-lucia/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/la-strada-per-la-citta-dei-miracoli-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-12__misa_criolla_la_musica_sacra_incontra_i",
+    "title": "“Misa Criolla”, la musica sacra incontra il folk sud americano",
+    "date": "2026-12-12",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/misa-criolla-la-musica-sacra-incontra-il-folk-sud-americano/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2023/12/misa-criolla-600x338.jpg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-12_massimo_bubola_of_new_trolls_al_salieri_",
     "title": "Massimo Bubola & OF New Trolls al Salieri di Legnago",
     "date": "2026-12-12",
@@ -1078,6 +1050,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-13_torna_la_corsa_babbo_lake_sul_lago_di_ga",
+    "title": "Torna la corsa \"Babbo Lake\" sul Lago di Garda",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Corsi",
+    "venue_type": "Corsi",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/babbo-lake-corsa-lago-garda-13-dicembre-2026.html",
+    "buy_url": null,
+    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/1123609475023/babbo-lake-foto-ufficio-stampa-vrm-team-asd.jpg",
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2026-12-13_la_piazza_di_natale_a_monteforte_d_alpon",
     "title": "La Piazza di Natale a Monteforte d'Alpone: mercatini e Fiera del Pandoro",
     "date": "2026-12-13",
@@ -1101,6 +1087,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/santa-lucia-festa-piazza-isolo-13-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-13_la_leggenda_del_tango_zotto_e_il_trio_ja",
+    "title": "La leggenda del tango Zotto e il trio jazz guidato da Dario Deidda per le cene spettacolo del Teatro Ristori",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/cene-spettacolo-teatro-ristori-12-13-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1260,6 +1260,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-13_seconda_edizione_della_xmas_golden_walk_",
+    "title": "Seconda edizione della “Xmas Golden Walk”",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/xmas-golden-walk/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Xmas-Golden-Walk-600x338.jpg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-13_babbo_lake_run_in_marcia_per_la_solidari",
     "title": "Babbo Lake Run in marcia per la solidarietà verso… il Natale",
     "date": "2026-12-13",
@@ -1274,17 +1288,45 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-13_concerto_di_natale_a_432_hz",
-    "title": "Concerto di Natale a 432 Hz",
+    "id": "cittadiverona_2026-12-13__la_freccia_azzurra_al_dim",
+    "title": "“La freccia azzurra” al Dim",
     "date": "2026-12-13",
     "time": "",
-    "type": "Concerti",
-    "venue_type": "Concerti",
+    "type": "Natale",
+    "venue_type": "Natale",
     "location": "Verona",
     "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/concerto-natale-432-hz/",
+    "url": "https://www.cittadiverona.it/eventi/freccia-azzurra/",
     "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Concerto-Natale-13-dicembre-Merysse-600x338.jpg",
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2015/12/freccia-azzurra-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-13_il_mago_di_oz_al_teatro_stimate",
+    "title": "Il mago di Oz al Teatro Stimate",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Eventi per bambini",
+    "venue_type": "Eventi per bambini",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/il-mago-di-oz-al-teatro-stimate/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2019/02/oz-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-13_rassegna_bussolengo_a_teatro_",
+    "title": "Rassegna “Bussolengo a Teatro”",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/rassegna-bussolengo-a-teatro/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2023/10/bussolengo-a-teatro-2026-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1302,6 +1344,34 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-13_concerto_di_natale_a_432_hz",
+    "title": "Concerto di Natale a 432 Hz",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Concerti",
+    "venue_type": "Concerti",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/concerto-natale-432-hz/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Concerto-Natale-13-dicembre-Merysse-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-13__totalmente_incompatibili_corrado_nuzzo_",
+    "title": "“Totalmente incompatibili” Corrado Nuzzo e Maria Di Biase al Salieri di Legnago",
+    "date": "2026-12-13",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/totalmente-incompatibili-corrado-nuzzo-maria-di-biase-salieri-legnago/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Totalmente-incompatibili-600x338.jpg",
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2026-12-14_jazzset_orchestra_in_concerto_al_cinetea",
     "title": "Jazzset Orchestra in concerto al Cineteatro San Massimo",
     "date": "2026-12-14",
@@ -1311,20 +1381,6 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/jazzset-orchestra-concerto-14-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-15_albero_di_natale_in_macram_",
-    "title": "Albero di Natale in macramè",
-    "date": "2026-12-15",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/albero-natale-macrame-15-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1358,6 +1414,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-18_karaoke_live_andfriends_band",
+    "title": "Karaoke live // @andfriends band",
+    "date": "2026-12-18",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/karaoke-live-andfriends-band-18-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-18_seminario_gratuito_ma_chi_te_l_ha_detto_",
     "title": "Seminario gratuito “Ma chi te l’ha detto?”",
     "date": "2026-12-18",
@@ -1383,6 +1453,34 @@
     "url": "https://www.cittadiverona.it/eventi/oratorio-natale-bwv-248-johann-sebastian-bach/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Frau-Musika-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-22_alessandro_anderloni_per_una_coperta_per",
+    "title": "Alessandro Anderloni per “Una coperta per la Ronda”",
+    "date": "2026-12-22",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/alessandro-anderloni-coperta-ronda/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/una-coperta-per-la-ronda-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-23_concerto_di_natale_con_il_piazza_brass_q",
+    "title": "Concerto di Natale con il “Piazza Brass Quintet” al Teatro SS. Trinità",
+    "date": "2026-12-23",
+    "time": "",
+    "type": "Concerti",
+    "venue_type": "Concerti",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/concerto-natale-piazza-brass-quintet/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Concerto-di-Natale-2026-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1425,6 +1523,20 @@
     "url": "https://www.cittadiverona.it/eventi/mercatino-antiquariato-a-valeggio-sul-mincio/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2025/02/mercatino-antiquariato-valeggio-sul-mincio-2026-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-27__raffaella_sognando_la_carr_al_teatro_nu",
+    "title": "“Raffaella! Sognando la Carrà” al Teatro Nuovo di Verona",
+    "date": "2026-12-27",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/raffaella-sognando-la-carra-verona/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/raffaella-a-ballare-comincia-tu-600x338.jpg",
     "category": "cultura"
   },
   {
