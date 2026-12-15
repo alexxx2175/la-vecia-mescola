@@ -784,20 +784,6 @@
     "category": "fiere"
   },
   {
-    "id": "veronasera_2026-12-14_jazzset_orchestra_in_concerto_al_cinetea",
-    "title": "Jazzset Orchestra in concerto al Cineteatro San Massimo",
-    "date": "2026-12-14",
-    "time": "",
-    "type": "Concerti",
-    "venue_type": "Concerti",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/jazzset-orchestra-concerto-14-dicembre-2026.html",
-    "buy_url": null,
-    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/13102570301496/locandina-28.jpg",
-    "category": "concerti_pop"
-  },
-  {
     "id": "veronasera_2026-12-15_albero_di_natale_in_macram_",
     "title": "Albero di Natale in macramè",
     "date": "2026-12-15",
@@ -809,6 +795,20 @@
     "url": "https://www.veronasera.it/eventi/albero-natale-macrame-15-dicembre-2026.html",
     "buy_url": null,
     "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-15__indovina_chi_viene_a_cena_con_cesare_bo",
+    "title": "“Indovina chi viene a cena” con Cesare Bocci e Vittoria Belvedere al Salieri di Legnago",
+    "date": "2026-12-15",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/indovina-chi-viene-a-cena-con-cesare-bocci-e-vittoria-belvedere-al-salieri-di-legnago/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/indovina-chi-viene-a-cena-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -900,13 +900,13 @@
     "title": "Il fiume Adige e l'inverno: discesa in gommone",
     "date": "2026-12-19",
     "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
+    "type": "Escursioni",
+    "venue_type": "Escursioni",
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/fiume-adige-inverno-discesa-gommone-19-dicembre-2026.html",
     "buy_url": null,
-    "image": null,
+    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/64894568766896/il-fiume-adige-e-l-inverno-discesa-in-gommone.png",
     "category": "cultura"
   },
   {
@@ -1218,20 +1218,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2027-01-06__natale_in_allegria_a_bussolengo_come_in",
-    "title": "“Natale in allegria. A Bussolengo come in alta quota”: tutti gli eventi in programma",
-    "date": "2027-01-06",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/natale-allegria-festa-bussolengo-28-novembre-2026-6-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "veronasera_2027-01-06_un_natale_soave_banchetti_presepi_pista_",
     "title": "Un Natale Soave: banchetti, presepi, pista di pattinaggio e tradizioni",
     "date": "2027-01-06",
@@ -1241,6 +1227,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/natale-soave-mercatini-festa-5-dicembre-2026-6-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-06__natale_in_allegria_a_bussolengo_come_in",
+    "title": "“Natale in allegria. A Bussolengo come in alta quota”: tutti gli eventi in programma",
+    "date": "2027-01-06",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/natale-allegria-festa-bussolengo-28-novembre-2026-6-gennaio-2027.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1311,6 +1311,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/mercatini-natale-favola-san-bonifacio-20-novembre-2026-10-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-10__photography_changes_everything_agli_sca",
+    "title": "“Photography changes Everything”: agli Scavi Scaligeri la mostra dedicata a Mauro Fiorese e Sergio Maria Visciano",
+    "date": "2027-01-10",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/fotografia-mauro-fiorese-sergio-maria-visciano-scavi-scaligeri-21-novembre-2026-10-gennaio-2027.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
