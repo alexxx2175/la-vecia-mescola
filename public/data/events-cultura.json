@@ -644,20 +644,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-11-28_lazise_on_ice",
-    "title": "Lazise On Ice",
-    "date": "2026-11-28",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/lazise-on-ice/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Lazise-On-Ice-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-11-28__un_natale_di_emozioni_a_lazise_col_e_pa",
     "title": "“Un Natale di Emozioni” a Lazise, Colà e Pacengo",
     "date": "2026-11-28",
@@ -672,6 +658,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-11-28_lazise_on_ice",
+    "title": "Lazise On Ice",
+    "date": "2026-11-28",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/lazise-on-ice/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Lazise-On-Ice-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-11-29__dicembre_lupatotino_il_natale_san_giova",
     "title": "“Dicembre Lupatotino”: il Natale San Giovanni Lupatoto",
     "date": "2026-11-29",
@@ -683,6 +683,20 @@
     "url": "https://www.cittadiverona.it/eventi/natale-san-giovanni-lupatoto/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/dicembre-lupatotino-2026-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-01_natale_a_buttapietra_il_paese_dell_avven",
+    "title": "Natale a Buttapietra – Il Paese dell’Avvento",
+    "date": "2026-12-01",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-buttapietra/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/natale-a-buttapietra-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -756,6 +770,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-05_natale_a_bosco_chiesanuova",
+    "title": "Natale a Bosco Chiesanuova",
+    "date": "2026-12-05",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-bosco-chiesanuova/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2024/12/il-bosco-delle-fate-natale-bosco-chiesanuova-600x338.jpg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-05_natale_a_soave_al_parco_della_rimembranz",
     "title": "Natale a Soave al Parco della Rimembranza",
     "date": "2026-12-05",
@@ -782,20 +810,6 @@
     "buy_url": null,
     "image": null,
     "category": "fiere"
-  },
-  {
-    "id": "veronasera_2026-12-16__le_pietre_di_verona_un_viaggio_dal_tram",
-    "title": "“Le pietre di Verona: un viaggio dal tramonto all’alba”",
-    "date": "2026-12-16",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/le-pietre-verona-fotografia-16-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
   },
   {
     "id": "veronasera_2026-12-17__l_ultimo_re_magio_il_vangelo_secondo_ed",
@@ -938,6 +952,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-18__pulcheria_della_compagnia_le_fal_e_al_t",
+    "title": "“Pulcheria” della compagnia Le Falìe al Teatro Astra",
+    "date": "2026-12-18",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/pulcheria-compagnia-le-falie/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/pulcheria-600x338.jpg",
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2026-12-19__pulcheria_lo_spettacolo_di_alessandro_a",
     "title": "\"Pulcheria\", lo spettacolo di Alessandro Anderloni al Cinema Teatro Astra di San Giovanni Lupatoto",
     "date": "2026-12-19",
@@ -1064,6 +1092,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-19_seconda_edizione_vox_generation_band_in_",
+    "title": "Seconda edizione “Vox Generation Band” in Fucina Culturale Machiavelli",
+    "date": "2026-12-19",
+    "time": "",
+    "type": "Concerti",
+    "venue_type": "Concerti",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/vox-generation-band/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/vox-generation-band-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-19_oratorio_di_natale_bwv_248_di_johann_seb",
     "title": "Oratorio di Natale “BWV 248” di Johann Sebastian Bach",
     "date": "2026-12-19",
@@ -1162,6 +1204,62 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-20_mercatino_dell_antiquariato_di_soave",
+    "title": "Mercatino dell’Antiquariato di Soave",
+    "date": "2026-12-20",
+    "time": "",
+    "type": "Mercatini",
+    "venue_type": "Mercatini",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/mercatino-dell-antiquariato-di-soave/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/02/mercatino-antiquariato-soave-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-20__la_regina_delle_nevi_al_teatro_stimate",
+    "title": "“La Regina delle Nevi” al Teatro Stimate",
+    "date": "2026-12-20",
+    "time": "",
+    "type": "Eventi per bambini",
+    "venue_type": "Eventi per bambini",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/la-regina-delle-nevi/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/La-regina-delle-Nevi-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-20__il_teatro_verde_artificiale_alla_fucina",
+    "title": "“Il Teatro Verde artificiale” alla Fucina Culturale Machiavelli",
+    "date": "2026-12-20",
+    "time": "",
+    "type": "Eventi per bambini",
+    "venue_type": "Eventi per bambini",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/il-teatro-verde-artificiale/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/il-teatro-verde-artificiale-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-20_filippo_caccamo_torna_a_verona_con_il_nu",
+    "title": "Filippo Caccamo torna a Verona con il nuovo spettacolo “Fuori di tela”",
+    "date": "2026-12-20",
+    "time": "",
+    "type": "Teatro",
+    "venue_type": "Teatro",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/filippo-caccamo-torna-verona-nuovo-spettacolo-fuori-di-tela/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/04/Filippo-Caccamo-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2026-12-21_natale_al_centro_suoni_di_gioia_a_prun_",
     "title": "Natale al centro – \"Suoni di gioia a Prun\"",
     "date": "2026-12-21",
@@ -1201,6 +1299,20 @@
     "url": "https://www.veronasera.it/eventi/workshop-tovaglietta-natalizia-21-dicembre-2026.html",
     "buy_url": null,
     "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-22_piazza_santa_toscana_diventa_la_piazza_d",
+    "title": "Piazza Santa Toscana diventa “La Piazza dei Desideri”",
+    "date": "2026-12-22",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/piazza-santa-toscana-diventa-la-piazza-dei-desideri/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/piazza-dei-desideri-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1414,6 +1526,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2027-01-06_valeggio_s_illumina_il_natale_tra_cultur",
+    "title": "Valeggio s'illumina: il Natale tra cultura, spettacoli ed eventi",
+    "date": "2027-01-06",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/valeggio-illumina-natale-22-novembre-2026-6-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2027-01-09_de_andr_la_storia_al_teatro_nuovo_di_ver",
     "title": "De André – La Storia al Teatro Nuovo di Verona",
     "date": "2027-01-09",
@@ -1453,6 +1579,20 @@
     "url": "https://www.cittadiverona.it/eventi/verona-suona-amy-winehouse/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/10/amy-winehouse-verona-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-17_la_rassegna_internazionale_presepi_dal_m",
+    "title": "La rassegna internazionale \"Presepi dal Mondo\" torna a Verona",
+    "date": "2027-01-17",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/presepi-dal-mondo-19-novembre-2026-17-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
     "category": "cultura"
   },
   {
