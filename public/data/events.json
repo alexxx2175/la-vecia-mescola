@@ -1,18 +1,5 @@
 [
   {
-    "id": "arena_2026-12-16_il_lago_dei_cigni",
-    "title": "Il Lago dei Cigni",
-    "date": "2026-12-16",
-    "time": "19:00",
-    "type": "Balletto",
-    "venue_type": "Teatro Filarmonico",
-    "location": "Teatro Filarmonico",
-    "source": "arena.it",
-    "url": "https://www.arena.it/teatro-filarmonico-verona/il-lago-dei-cigni/",
-    "buy_url": "https://shop.fondazionearena.it/index.php?nvpg[sell]&amp;cmd=pricesmap&amp;pcode=13134436&amp;tcode=vt0020008",
-    "image": null
-  },
-  {
     "id": "arena_2026-12-18_il_lago_dei_cigni",
     "title": "Il Lago dei Cigni",
     "date": "2026-12-18",
