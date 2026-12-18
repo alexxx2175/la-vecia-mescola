@@ -644,20 +644,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-11-28__un_natale_di_emozioni_a_lazise_col_e_pa",
-    "title": "“Un Natale di Emozioni” a Lazise, Colà e Pacengo",
-    "date": "2026-11-28",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/natale-a-lazise/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/natale-lazise-pacengo-cola-2026-2027-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-11-28_lazise_on_ice",
     "title": "Lazise On Ice",
     "date": "2026-11-28",
@@ -669,6 +655,20 @@
     "url": "https://www.cittadiverona.it/eventi/lazise-on-ice/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Lazise-On-Ice-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-11-28__un_natale_di_emozioni_a_lazise_col_e_pa",
+    "title": "“Un Natale di Emozioni” a Lazise, Colà e Pacengo",
+    "date": "2026-11-28",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-a-lazise/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/natale-lazise-pacengo-cola-2026-2027-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -812,62 +812,6 @@
     "category": "fiere"
   },
   {
-    "id": "veronasera_2026-12-17__l_ultimo_re_magio_il_vangelo_secondo_ed",
-    "title": "“L’ultimo Re Magio. Il Vangelo secondo Eduardo”",
-    "date": "2026-12-17",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/ultimo-re-magio-teatro-modus-17-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-17__arlecchino_marchese_al_teatro_camploy_d",
-    "title": "\"Arlecchino Marchese\" al Teatro Camploy di Verona",
-    "date": "2026-12-17",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/arlecchino-marchese-teatro-camploy-17-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-17_il_concerto_di_natale_de_i_virtuosi_ital",
-    "title": "Il Concerto di Natale de I Virtuosi Italiani con il sassofonista Federico Mondelci",
-    "date": "2026-12-17",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/concerto-natale-virtuosi-italiani-federico-mondelci-17-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-17_alessandra_pacilli_presenta_la_settimana",
-    "title": "Alessandra Pacilli presenta “La settimana santa” a Villa Meriggio",
-    "date": "2026-12-17",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/sette-giorni-convento-alessandra-pacilli-settimana-santa-17-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-17__la_neve_di_william_l_appuntamento_natal",
     "title": "“La neve di William”, l’appuntamento natalizio di Casa Shakesperare",
     "date": "2026-12-17",
@@ -905,6 +849,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/hotel-due-torri-verona-christmas-party-18-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-18_al_teatro_modus_lo_spettacolo_un_bravo_r",
+    "title": "Al Teatro Modus lo spettacolo “Un bravo ragazzo”",
+    "date": "2026-12-18",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/un-bravo-ragazzo-teatro-modus-18-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -970,13 +928,13 @@
     "title": "\"Pulcheria\", lo spettacolo di Alessandro Anderloni al Cinema Teatro Astra di San Giovanni Lupatoto",
     "date": "2026-12-19",
     "time": "",
-    "type": "Teatri",
-    "venue_type": "Teatri",
+    "type": "Evento",
+    "venue_type": "Evento",
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/pulcheria-teatro-astra-18-19-dicembre-2026.html",
     "buy_url": null,
-    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/66015234298603/pulcheria-foto-ufficio-stampa-cinema-teatro-astra.jpg",
+    "image": null,
     "category": "cultura"
   },
   {
@@ -1036,6 +994,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-19_concerto_gospel_trib_gospel_singers",
+    "title": "Concerto gospel - Tribù Gospel Singers",
+    "date": "2026-12-19",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/concerto-tribu-gospel-singers-19-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2026-12-19_i_dea_diva_tornano_allo_stone_rose",
     "title": "I Dea Diva tornano allo Stone Rose",
     "date": "2026-12-19",
@@ -1064,20 +1036,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-19_concerto_gospel_trib_gospel_singers",
-    "title": "Concerto gospel - Tribù Gospel Singers",
-    "date": "2026-12-19",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/concerto-tribu-gospel-singers-19-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "veronasera_2026-12-19_natale_al_centro_dipingi_il_tuo_natale_e",
     "title": "Natale al centro – Dipingi il tuo Natale e pianta la tua stella!",
     "date": "2026-12-19",
@@ -1092,17 +1050,17 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-19_seconda_edizione_vox_generation_band_in_",
-    "title": "Seconda edizione “Vox Generation Band” in Fucina Culturale Machiavelli",
+    "id": "cittadiverona_2026-12-19__arsenale_incantato_due_appuntamenti_mus",
+    "title": "“Arsenale Incantato”: due appuntamenti musicali dedicati a tutta la famiglia",
     "date": "2026-12-19",
     "time": "",
-    "type": "Concerti",
-    "venue_type": "Concerti",
+    "type": "Eventi per bambini",
+    "venue_type": "Eventi per bambini",
     "location": "Verona",
     "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/vox-generation-band/",
+    "url": "https://www.cittadiverona.it/eventi/arsenale-incantato/",
     "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/vox-generation-band-600x338.jpeg",
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Arsenale-Incantato-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -1117,6 +1075,20 @@
     "url": "https://www.cittadiverona.it/eventi/oratorio-natale-bwv-248-johann-sebastian-bach/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Frau-Musika-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-19_seconda_edizione_vox_generation_band_in_",
+    "title": "Seconda edizione “Vox Generation Band” in Fucina Culturale Machiavelli",
+    "date": "2026-12-19",
+    "time": "",
+    "type": "Concerti",
+    "venue_type": "Concerti",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/vox-generation-band/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/vox-generation-band-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -1148,6 +1120,48 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-20_visite_guidate_gratuite_all_ex_campo_di_",
+    "title": "Visite guidate gratuite all'ex campo di concentramento di Montorio",
+    "date": "2026-12-20",
+    "time": "",
+    "type": "Turismo",
+    "venue_type": "Turismo",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/visita-ex-campo-concentramento-montorio-19-20-dicembre-2026.html",
+    "buy_url": null,
+    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/34215568066676/ex-campo-di-concentramento-di-montorio-foto-ufficio-stampa-comune-di-verona-3.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-20__wonder_christmas_al_teatro_camploy",
+    "title": "“Wonder Christmas” al Teatro Camploy",
+    "date": "2026-12-20",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/wonder-christmas-concerto-natale-teatro-camploy-20-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-20_arsenale_incantato_un_weekend_in_musica_",
+    "title": "Arsenale Incantato: un weekend in musica a Verona con Il Giardino dei Linguaggi e il Coro Cellule",
+    "date": "2026-12-20",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/arsenale-incantato-musica-19-20-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2026-12-20_visita_guidata_santo_stefano_la_chiesa_e",
     "title": "Visita guidata: Santo Stefano, la chiesa e il suo quartiere",
     "date": "2026-12-20",
@@ -1162,20 +1176,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-20__la_regina_delle_nevi_",
-    "title": "\"La regina delle nevi\"",
-    "date": "2026-12-20",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/la-regina-delle-nevi-fondazione-aida-20-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "veronasera_2026-12-20_escursione_la_vecia_via_della_lana_un_it",
     "title": "Escursione - La vecia via della lana: un itinerario storico tra panorami, natura e antiche leggende",
     "date": "2026-12-20",
@@ -1185,6 +1185,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/escursione-la-vecia-via-della-lana-20-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-20__la_regina_delle_nevi_",
+    "title": "\"La regina delle nevi\"",
+    "date": "2026-12-20",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/la-regina-delle-nevi-fondazione-aida-20-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1381,6 +1395,34 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/piazza-desideri-festa-natale-22-24-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-25_il_pranzo_di_natale_natale_in_collina",
+    "title": "Il pranzo di Natale - Natale in collina",
+    "date": "2026-12-25",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/pranzo-di-natale-in-collina-25-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-25_pranzo_di_natale_2026_in_villa_cariola",
+    "title": "Pranzo di Natale 2026 in Villa Cariola",
+    "date": "2026-12-25",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/pranzo-natale-villa-cariola-25-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
