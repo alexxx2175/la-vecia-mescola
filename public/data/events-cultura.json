@@ -826,90 +826,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2026-12-18__non_hanno_un_dubbio_luca_bizzarri_al_te",
-    "title": "\"Non hanno un dubbio\", Luca Bizzarri al Teatro Centrale di San Bonifacio",
-    "date": "2026-12-18",
-    "time": "",
-    "type": "Teatri",
-    "venue_type": "Teatri",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/non-hanno-un-dubbio-luca-bizzarri-teatro-centrale-18-dicembre-2026.html",
-    "buy_url": null,
-    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/18186267598905/luca-bizzarri-foto-ufficio-stampa-dalvivo-eventi.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-18_hotel_due_torri_verona_christmas_party",
-    "title": "Hotel Due Torri Verona | Christmas Party",
-    "date": "2026-12-18",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/hotel-due-torri-verona-christmas-party-18-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-18_al_teatro_modus_lo_spettacolo_un_bravo_r",
-    "title": "Al Teatro Modus lo spettacolo “Un bravo ragazzo”",
-    "date": "2026-12-18",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/un-bravo-ragazzo-teatro-modus-18-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-18_karaoke_live_andfriends_band",
-    "title": "Karaoke live // @andfriends band",
-    "date": "2026-12-18",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/karaoke-live-andfriends-band-18-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-18__ma_chi_te_l_ha_detto_si_sempre_fatto_co",
-    "title": "\"Ma chi te l'ha detto? Si è sempre fatto così\"",
-    "date": "2026-12-18",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/ma-chi-te-ha-detto-si-e-sempre-fatto-cosi-18-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "cittadiverona_2026-12-18_seminario_gratuito_ma_chi_te_l_ha_detto_",
-    "title": "Seminario gratuito “Ma chi te l’ha detto?”",
-    "date": "2026-12-18",
-    "time": "",
-    "type": "Convegni",
-    "venue_type": "Convegni",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/seminario-gratuito-ma-chi-te-l-ha-detto/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/seminario-ma-chi-te-lo-ha-detto-600x338.jpg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-18__pulcheria_della_compagnia_le_fal_e_al_t",
     "title": "“Pulcheria” della compagnia Le Falìe al Teatro Astra",
     "date": "2026-12-18",
@@ -1064,20 +980,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-19_oratorio_di_natale_bwv_248_di_johann_seb",
-    "title": "Oratorio di Natale “BWV 248” di Johann Sebastian Bach",
-    "date": "2026-12-19",
-    "time": "",
-    "type": "Concerti",
-    "venue_type": "Concerti",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/oratorio-natale-bwv-248-johann-sebastian-bach/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Frau-Musika-600x338.jpg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-19_seconda_edizione_vox_generation_band_in_",
     "title": "Seconda edizione “Vox Generation Band” in Fucina Culturale Machiavelli",
     "date": "2026-12-19",
@@ -1089,6 +991,20 @@
     "url": "https://www.cittadiverona.it/eventi/vox-generation-band/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/vox-generation-band-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-19_oratorio_di_natale_bwv_248_di_johann_seb",
+    "title": "Oratorio di Natale “BWV 248” di Johann Sebastian Bach",
+    "date": "2026-12-19",
+    "time": "",
+    "type": "Concerti",
+    "venue_type": "Concerti",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/oratorio-natale-bwv-248-johann-sebastian-bach/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Frau-Musika-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1232,20 +1148,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-20__la_regina_delle_nevi_al_teatro_stimate",
-    "title": "“La Regina delle Nevi” al Teatro Stimate",
-    "date": "2026-12-20",
-    "time": "",
-    "type": "Eventi per bambini",
-    "venue_type": "Eventi per bambini",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/la-regina-delle-nevi/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/La-regina-delle-Nevi-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-20__il_teatro_verde_artificiale_alla_fucina",
     "title": "“Il Teatro Verde artificiale” alla Fucina Culturale Machiavelli",
     "date": "2026-12-20",
@@ -1257,6 +1159,20 @@
     "url": "https://www.cittadiverona.it/eventi/il-teatro-verde-artificiale/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/il-teatro-verde-artificiale-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-20__la_regina_delle_nevi_al_teatro_stimate",
+    "title": "“La Regina delle Nevi” al Teatro Stimate",
+    "date": "2026-12-20",
+    "time": "",
+    "type": "Eventi per bambini",
+    "venue_type": "Eventi per bambini",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/la-regina-delle-nevi/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/La-regina-delle-Nevi-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -1428,6 +1344,34 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-26__pedr_s_il_respiro_gelido_del_baldo_",
+    "title": "“Pedrùs - Il respiro gelido del Baldo”",
+    "date": "2026-12-26",
+    "time": "",
+    "type": "Manifestazioni",
+    "venue_type": "Manifestazioni",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/pedrus-respiro-gelido-monte-baldo-26-dicembre-2026.html",
+    "buy_url": null,
+    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/65177166020376/pedru-s-la-locandina.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-26_natale_al_centro_proiezione_del_film_le_",
+    "title": "Natale al centro: proiezione del film “Le cinque leggende”",
+    "date": "2026-12-26",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/natale-al-centro-film-le-cinque-leggende-26-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-26_presepe_vivente_a_corso_di_grezzana",
     "title": "Presepe Vivente a Corso di Grezzana",
     "date": "2026-12-26",
@@ -1439,6 +1383,20 @@
     "url": "https://www.cittadiverona.it/eventi/presepe-vivente-a-corso-di-grezzana/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2024/11/presepe-vivente-corso-di-grezzana-2026-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-27__il_sorriso_del_natale_al_teatro_central",
+    "title": "“Il Sorriso del Natale” al Teatro Centrale di San Bonifacio",
+    "date": "2026-12-27",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/sorriso-natale-concerto-teatro-centrale-26-27-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
     "category": "cultura"
   },
   {
@@ -1577,6 +1535,34 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/valeggio-illumina-natale-22-novembre-2026-6-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-06_un_natale_soave_banchetti_presepi_pista_",
+    "title": "Un Natale Soave: banchetti, presepi, pista di pattinaggio e tradizioni",
+    "date": "2027-01-06",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/natale-soave-mercatini-festa-5-dicembre-2026-6-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-06__natale_in_allegria_a_bussolengo_come_in",
+    "title": "“Natale in allegria. A Bussolengo come in alta quota”: tutti gli eventi in programma",
+    "date": "2027-01-06",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/natale-allegria-festa-bussolengo-28-novembre-2026-6-gennaio-2027.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
