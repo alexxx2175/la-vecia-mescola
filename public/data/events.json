@@ -1,15 +1,15 @@
 [
   {
-    "id": "arena_2026-12-18_il_lago_dei_cigni",
-    "title": "Il Lago dei Cigni",
-    "date": "2026-12-18",
-    "time": "20:00",
-    "type": "Balletto",
+    "id": "arena_2026-12-19_visita_guidata_a_teatro_|_le_s",
+    "title": "Visita guidata a teatro | Le Sale della Musica",
+    "date": "2026-12-19",
+    "time": "10:30",
+    "type": "Visita guidata",
     "venue_type": "Teatro Filarmonico",
     "location": "Teatro Filarmonico",
     "source": "arena.it",
-    "url": "https://www.arena.it/teatro-filarmonico-verona/il-lago-dei-cigni/",
-    "buy_url": "https://shop.fondazionearena.it/index.php?nvpg[sell]&amp;cmd=pricesmap&amp;pcode=13134437&amp;tcode=vt0020008",
+    "url": "https://www.arena.it/teatro-filarmonico-verona/visita-guidata-a-teatro-le-sale-della-musica/",
+    "buy_url": "https://shop.fondazionearena.it/index.php?nvpg[sell]&amp;cmd=prices&amp;pcode=13540418&amp;tcode=vt0020008",
     "image": null
   },
   {
@@ -23,19 +23,6 @@
     "source": "arena.it",
     "url": "https://www.arena.it/teatro-filarmonico-verona/il-lago-dei-cigni/",
     "buy_url": "https://shop.arena.it/it/event/il-lago-dei-cigni/283410",
-    "image": null
-  },
-  {
-    "id": "arena_2026-12-19_visita_guidata_a_teatro_|_le_s",
-    "title": "Visita guidata a teatro | Le Sale della Musica",
-    "date": "2026-12-19",
-    "time": "10:30",
-    "type": "Visita guidata",
-    "venue_type": "Teatro Filarmonico",
-    "location": "Teatro Filarmonico",
-    "source": "arena.it",
-    "url": "https://www.arena.it/teatro-filarmonico-verona/visita-guidata-a-teatro-le-sale-della-musica/",
-    "buy_url": "https://shop.fondazionearena.it/index.php?nvpg[sell]&amp;cmd=prices&amp;pcode=13540418&amp;tcode=vt0020008",
     "image": null
   },
   {
