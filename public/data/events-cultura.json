@@ -644,20 +644,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-11-28_lazise_on_ice",
-    "title": "Lazise On Ice",
-    "date": "2026-11-28",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/lazise-on-ice/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Lazise-On-Ice-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-11-28__un_natale_di_emozioni_a_lazise_col_e_pa",
     "title": "“Un Natale di Emozioni” a Lazise, Colà e Pacengo",
     "date": "2026-11-28",
@@ -669,6 +655,20 @@
     "url": "https://www.cittadiverona.it/eventi/natale-a-lazise/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/natale-lazise-pacengo-cola-2026-2027-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-11-28_lazise_on_ice",
+    "title": "Lazise On Ice",
+    "date": "2026-11-28",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/lazise-on-ice/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Lazise-On-Ice-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -826,146 +826,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-18__pulcheria_della_compagnia_le_fal_e_al_t",
-    "title": "“Pulcheria” della compagnia Le Falìe al Teatro Astra",
-    "date": "2026-12-18",
-    "time": "",
-    "type": "Teatro",
-    "venue_type": "Teatro",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/pulcheria-compagnia-le-falie/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/pulcheria-600x338.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-19__pulcheria_lo_spettacolo_di_alessandro_a",
-    "title": "\"Pulcheria\", lo spettacolo di Alessandro Anderloni al Cinema Teatro Astra di San Giovanni Lupatoto",
-    "date": "2026-12-19",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/pulcheria-teatro-astra-18-19-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-19__vox_generation_band_il_concerto_delle_b",
-    "title": "“Vox Generation Band”, il concerto delle band delle scuole superiori di Verona e provincia",
-    "date": "2026-12-19",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/vox-generation-band-concerto-19-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-19_il_fiume_adige_e_l_inverno_discesa_in_go",
-    "title": "Il fiume Adige e l'inverno: discesa in gommone",
-    "date": "2026-12-19",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/fiume-adige-inverno-discesa-gommone-19-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-19_visita_guidata_natale_tra_le_luci_a_pesc",
-    "title": "Visita guidata: Natale tra le luci a Peschiera",
-    "date": "2026-12-19",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/natale-visita-peschiera-19-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-19_la_terrazza_pi_bella_di_verona_visita_gu",
-    "title": "La terrazza più bella di Verona: visita guidata a Palazzo Maffei",
-    "date": "2026-12-19",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/visita-guidata-palazzo-maffei-19-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-19_concerto_gospel_trib_gospel_singers",
-    "title": "Concerto gospel - Tribù Gospel Singers",
-    "date": "2026-12-19",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/concerto-tribu-gospel-singers-19-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-19_i_dea_diva_tornano_allo_stone_rose",
-    "title": "I Dea Diva tornano allo Stone Rose",
-    "date": "2026-12-19",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/dea-diva-concerto-stone-rose-19-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-19_angioletti_di_natale_laboratorio_creativ",
-    "title": "Angioletti di Natale – Laboratorio creativo per bambini",
-    "date": "2026-12-19",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/angioletti-di-natale-laboratorio-creativo-19-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-19_natale_al_centro_dipingi_il_tuo_natale_e",
-    "title": "Natale al centro – Dipingi il tuo Natale e pianta la tua stella!",
-    "date": "2026-12-19",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/natale-al-centro-laboratorio-19-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-19__arsenale_incantato_due_appuntamenti_mus",
     "title": "“Arsenale Incantato”: due appuntamenti musicali dedicati a tutta la famiglia",
     "date": "2026-12-19",
@@ -977,34 +837,6 @@
     "url": "https://www.cittadiverona.it/eventi/arsenale-incantato/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Arsenale-Incantato-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
-    "id": "cittadiverona_2026-12-19_seconda_edizione_vox_generation_band_in_",
-    "title": "Seconda edizione “Vox Generation Band” in Fucina Culturale Machiavelli",
-    "date": "2026-12-19",
-    "time": "",
-    "type": "Concerti",
-    "venue_type": "Concerti",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/vox-generation-band/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/vox-generation-band-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
-    "id": "cittadiverona_2026-12-19_oratorio_di_natale_bwv_248_di_johann_seb",
-    "title": "Oratorio di Natale “BWV 248” di Johann Sebastian Bach",
-    "date": "2026-12-19",
-    "time": "",
-    "type": "Concerti",
-    "venue_type": "Concerti",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/oratorio-natale-bwv-248-johann-sebastian-bach/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Frau-Musika-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -1106,6 +938,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-20_concerto_gospel_trib_gospel_singers",
+    "title": "Concerto gospel - Tribù Gospel Singers",
+    "date": "2026-12-20",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/concerto-tribu-gospel-singers-20-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2026-12-20__la_regina_delle_nevi_",
     "title": "\"La regina delle nevi\"",
     "date": "2026-12-20",
@@ -1148,20 +994,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-20__il_teatro_verde_artificiale_alla_fucina",
-    "title": "“Il Teatro Verde artificiale” alla Fucina Culturale Machiavelli",
-    "date": "2026-12-20",
-    "time": "",
-    "type": "Eventi per bambini",
-    "venue_type": "Eventi per bambini",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/il-teatro-verde-artificiale/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/il-teatro-verde-artificiale-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-20__la_regina_delle_nevi_al_teatro_stimate",
     "title": "“La Regina delle Nevi” al Teatro Stimate",
     "date": "2026-12-20",
@@ -1173,6 +1005,20 @@
     "url": "https://www.cittadiverona.it/eventi/la-regina-delle-nevi/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/La-regina-delle-Nevi-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-20__il_teatro_verde_artificiale_alla_fucina",
+    "title": "“Il Teatro Verde artificiale” alla Fucina Culturale Machiavelli",
+    "date": "2026-12-20",
+    "time": "",
+    "type": "Eventi per bambini",
+    "venue_type": "Eventi per bambini",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/il-teatro-verde-artificiale/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/il-teatro-verde-artificiale-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -1386,6 +1232,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-27__raffaella_sognando_la_carr_al_teatro_nu",
+    "title": "“Raffaella! Sognando la Carrà” al Teatro Nuovo di Verona",
+    "date": "2026-12-27",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/raffaella-sognando-carra-teatro-nuovo-27-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2026-12-27__il_sorriso_del_natale_al_teatro_central",
     "title": "“Il Sorriso del Natale” al Teatro Centrale di San Bonifacio",
     "date": "2026-12-27",
@@ -1400,6 +1260,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-27__giotto_a_natale_i_colori_e_la_luce_",
+    "title": "\"Giotto a Natale: i colori e la luce\"",
+    "date": "2026-12-27",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/giotto-natale-visita-padova-27-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2026-12-27_tornano_i_fantastici_mercatini_di_natale",
     "title": "Tornano i fantastici Mercatini di Natale a Verona",
     "date": "2026-12-27",
@@ -1409,6 +1283,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/mercatini-natale-verona-20-novembre-27-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-27_shakespeare_interactive_museum_l_esperie",
+    "title": "Shakespeare Interactive Museum: l’esperienza immersiva n.1 a Verona",
+    "date": "2026-12-27",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/shakespeare-interactive-museum-visita-1-febbraio-27-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1568,6 +1456,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2027-01-06_villaggio_di_natale_flover",
+    "title": "Villaggio di Natale Flover",
+    "date": "2027-01-06",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/villaggio-natale-flover-6-novembre-2026-6-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2027-01-09_de_andr_la_storia_al_teatro_nuovo_di_ver",
     "title": "De André – La Storia al Teatro Nuovo di Verona",
     "date": "2027-01-09",
@@ -1579,6 +1481,20 @@
     "url": "https://www.cittadiverona.it/eventi/de-andre-la-storia-al-teatro-nuovo-di-verona/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2025/09/de-andre-storia-anime-salve-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-10_mercatini_di_natale_eventi_e_pista_di_pa",
+    "title": "Mercatini di Natale, eventi e pista di pattinaggio: “La Favola di San Bonifacio”",
+    "date": "2027-01-10",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/mercatini-natale-favola-san-bonifacio-20-novembre-2026-10-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
     "category": "cultura"
   },
   {
@@ -1619,6 +1535,34 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/presepi-dal-mondo-19-novembre-2026-17-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-26_per_il_centenario_del_museo_di_castelvec",
+    "title": "Per il centenario del Museo di Castelvecchio la mostra \"La Venere di Tiziano e il Rinascimento musicale\"",
+    "date": "2027-01-26",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/venere-tiziano-rinascimento-musicale-museo-castelvecchio-31-ottobre-2026-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-26_concerti_gospel_nella_provincia_di_veron",
+    "title": "Concerti gospel nella provincia di Verona",
+    "date": "2027-01-26",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/concerti-gospel-verona-novembre-dicembre-2026-gennaio-2027.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
