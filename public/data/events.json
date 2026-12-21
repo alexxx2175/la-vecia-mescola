@@ -1,18 +1,5 @@
 [
   {
-    "id": "arena_2026-12-20_il_lago_dei_cigni",
-    "title": "Il Lago dei Cigni",
-    "date": "2026-12-20",
-    "time": "15:30",
-    "type": "Balletto",
-    "venue_type": "Teatro Filarmonico",
-    "location": "Teatro Filarmonico",
-    "source": "arena.it",
-    "url": "https://www.arena.it/teatro-filarmonico-verona/il-lago-dei-cigni/",
-    "buy_url": "https://shop.fondazionearena.it/index.php?nvpg[sell]&amp;cmd=pricesmap&amp;pcode=13134435&amp;tcode=vt0020008",
-    "image": null
-  },
-  {
     "id": "arena_2026-12-31_il_lago_dei_cigni",
     "title": "Il Lago dei Cigni",
     "date": "2026-12-31",
@@ -400,6 +387,19 @@
     "source": "arena.it",
     "url": "https://www.arena.it/teatro-filarmonico-verona/2027/beethoven-concerto-per-violino/",
     "buy_url": "https://shop.arena.it/index.php?nvpg[sell]&amp;pcode=14470428&amp;tcode=vt0022841&amp;cmd=priceTicketSelection",
+    "image": null
+  },
+  {
+    "id": "arena_2027-06-11_riccardo_muti_|_ludwig_van_bee",
+    "title": "Riccardo Muti | Ludwig van Beethoven | Sinfonia n. 9",
+    "date": "2027-06-11",
+    "time": "21:00",
+    "type": "Concerto",
+    "venue_type": "Arena Opera Festival",
+    "location": "Arena di Verona",
+    "source": "arena.it",
+    "url": "https://www.arena.it/arena-opera-festival/ix-sinfonia/",
+    "buy_url": "https://shop.arena.it/index.php?nvpg%5Bsell%5D=&amp;pcode=14866769&amp;tcode=vt0021374&amp;cmd=priceTicketSelection&amp;qubsq=de7c5352-7c29-49e3-80c5-cc8895397440&amp;qubsp=fba9b4b9-9495-40c8-b915-d59f1e9e4374&amp;qubsts=1797766281&amp;qubsc=bestunion&amp;qubse=arenaverona&amp;qubsrt=Safetynet&amp;qubsh=f83a399fd5414f22fc89c9989c892ca5",
     "image": null
   },
   {
