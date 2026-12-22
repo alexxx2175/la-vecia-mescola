@@ -812,48 +812,6 @@
     "category": "fiere"
   },
   {
-    "id": "veronasera_2026-12-21_natale_al_centro_suoni_di_gioia_a_prun_",
-    "title": "Natale al centro – \"Suoni di gioia a Prun\"",
-    "date": "2026-12-21",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/natale-al-centro-suoni-di-gioia-a-prun-21-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-21_scienza_in_giallo_alan_zamboni_a_verona",
-    "title": "Scienza in giallo: Alan Zamboni a Verona",
-    "date": "2026-12-21",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/scienza-in-giallo-alan-zamboni-21-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-21_crea_la_tua_tovaglietta_natalizia",
-    "title": "Crea la tua tovaglietta natalizia",
-    "date": "2026-12-21",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/workshop-tovaglietta-natalizia-21-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-22_piazza_santa_toscana_diventa_la_piazza_d",
     "title": "Piazza Santa Toscana diventa “La Piazza dei Desideri”",
     "date": "2026-12-22",
@@ -1092,6 +1050,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-27_il_natale_nei_quartieri_della_terza_circ",
+    "title": "Il Natale nei quartieri della terza circoscrizione di Verona tra spettacoli, concerti e momenti di festa",
+    "date": "2026-12-27",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/festa-natale-terza-circoscrizione-6-27-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-27_mercatino_antiquariato_a_valeggio_sul_mi",
     "title": "Mercatino antiquariato a Valeggio sul Mincio",
     "date": "2026-12-27",
@@ -1316,6 +1288,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2027-01-06__il_bosco_delle_fate_tornano_i_mercatini",
+    "title": "\"Il Bosco delle Fate\", tornano i mercatini di Natale della Lessinia a Bosco Chiesanuova",
+    "date": "2027-01-06",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/bosco-fate-mercatini-natale-bosco-chiesanuova-5-dicembre-2026-6-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2027-01-09_de_andr_la_storia_al_teatro_nuovo_di_ver",
     "title": "De André – La Storia al Teatro Nuovo di Verona",
     "date": "2027-01-09",
@@ -1423,6 +1409,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/concerti-gospel-verona-novembre-dicembre-2026-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-26_natale_a_verona_visite_guidate_nelle_chi",
+    "title": "Natale a Verona: visite guidate nelle chiese storiche, tra arte, storia e meraviglia",
+    "date": "2027-01-26",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/natale-verona-visite-guidate-chiese-dicembre-2026-gennaio-2027.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
