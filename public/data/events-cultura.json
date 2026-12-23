@@ -826,20 +826,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-22_alessandro_anderloni_per_una_coperta_per",
-    "title": "Alessandro Anderloni per “Una coperta per la Ronda”",
-    "date": "2026-12-22",
-    "time": "",
-    "type": "Teatro",
-    "venue_type": "Teatro",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/alessandro-anderloni-coperta-ronda/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/una-coperta-per-la-ronda-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
     "id": "veronasera_2026-12-23_concerto_di_natale_al_teatro_ss_trinit_",
     "title": "Concerto di Natale al Teatro SS. Trinità",
     "date": "2026-12-23",
@@ -851,6 +837,48 @@
     "url": "https://www.veronasera.it/eventi/concerto-natala-piazza-brass-quintet-23-dicembre-2026.html",
     "buy_url": null,
     "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-23_auguri_di_natale_allo_stone_rose_touch_s",
+    "title": "Auguri di Natale allo Stone Rose: Touch & Soul",
+    "date": "2026-12-23",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/auguri-di-natale-concerto-stone-rose-23-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-23_concerto_gospel_trib_gospel_singers",
+    "title": "Concerto gospel - Tribù Gospel Singers",
+    "date": "2026-12-23",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/concerto-tribu-gospel-singers-23-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-23__natale_in_carega_zampognari_musica_e_tr",
+    "title": "“Natale in Carega”: zampognari, musica e tradizioni nel cuore di Verona",
+    "date": "2026-12-23",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-in-carega-zampognari-musica-tradizioni-cuore-verona/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/natale-in-carega-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -966,6 +994,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-26_visita_guidata_all_arena_di_verona_dai_c",
+    "title": "Visita guidata all’Arena di Verona: dai combattimenti dei gladiatori all’opera lirica",
+    "date": "2026-12-26",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/visita-guidata-arena-verona-26-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-26_presepe_vivente_a_corso_di_grezzana",
     "title": "Presepe Vivente a Corso di Grezzana",
     "date": "2026-12-26",
@@ -977,6 +1019,20 @@
     "url": "https://www.cittadiverona.it/eventi/presepe-vivente-a-corso-di-grezzana/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2024/11/presepe-vivente-corso-di-grezzana-2026-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-26_concerto_il_sorriso_del_natale_a_san_bon",
+    "title": "Concerto “Il Sorriso del Natale” a San Bonifacio",
+    "date": "2026-12-26",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/concerto-il-sorriso-del-natale/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2024/12/il-sorriso-del-Natale-decima-edizione-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -994,18 +1050,32 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-27_mercato_dell_antiquariato_e_modernariato",
+    "title": "Mercato dell’antiquariato e modernariato a Valeggio sul Mincio",
+    "date": "2026-12-27",
+    "time": "",
+    "type": "Mercatini",
+    "venue_type": "Mercatini",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/mercato-antiquariato-modernariato-valeggio-27-dicembre-2026.html",
+    "buy_url": null,
+    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/43807008096238/mercato-antiquariato-modernariato-valeggio-sul-mincio-2022-3.jpg",
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2026-12-27__il_sorriso_del_natale_al_teatro_central",
     "title": "“Il Sorriso del Natale” al Teatro Centrale di San Bonifacio",
     "date": "2026-12-27",
     "time": "",
-    "type": "Concerti",
-    "venue_type": "Concerti",
+    "type": "Evento",
+    "venue_type": "Evento",
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/sorriso-natale-concerto-teatro-centrale-26-27-dicembre-2026.html",
     "buy_url": null,
-    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/5392509065566/locandina-x-edizione-il-sorriso-del-natale.jpg",
-    "category": "concerti_pop"
+    "image": null,
+    "category": "cultura"
   },
   {
     "id": "veronasera_2026-12-27__giotto_a_natale_i_colori_e_la_luce_",
@@ -1017,6 +1087,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/giotto-natale-visita-padova-27-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-27_concerto_gospel_trib_gospel_singers",
+    "title": "Concerto gospel - Tribù Gospel Singers",
+    "date": "2026-12-27",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/concerto-tribu-gospel-singers-27-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1045,20 +1129,6 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/shakespeare-interactive-museum-visita-1-febbraio-27-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-27_il_natale_nei_quartieri_della_terza_circ",
-    "title": "Il Natale nei quartieri della terza circoscrizione di Verona tra spettacoli, concerti e momenti di festa",
-    "date": "2026-12-27",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/festa-natale-terza-circoscrizione-6-27-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1131,6 +1201,20 @@
     "url": "https://www.cittadiverona.it/eventi/abbadream-the-ultimate-abba-tribute-show-al-teatro-nuovo",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2025/11/abba-dream-2026-verona-1-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-30__pimpa_il_musical_a_pois_",
+    "title": "\"Pimpa. Il musical a pois\"",
+    "date": "2026-12-30",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/pimpa-il-musical-a-pois-fondazione-aida-30-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
     "category": "cultura"
   },
   {
@@ -1288,20 +1372,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2027-01-06__il_bosco_delle_fate_tornano_i_mercatini",
-    "title": "\"Il Bosco delle Fate\", tornano i mercatini di Natale della Lessinia a Bosco Chiesanuova",
-    "date": "2027-01-06",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/bosco-fate-mercatini-natale-bosco-chiesanuova-5-dicembre-2026-6-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2027-01-09_de_andr_la_storia_al_teatro_nuovo_di_ver",
     "title": "De André – La Storia al Teatro Nuovo di Verona",
     "date": "2027-01-09",
@@ -1325,20 +1395,6 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/mercatini-natale-favola-san-bonifacio-20-novembre-2026-10-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-10__photography_changes_everything_agli_sca",
-    "title": "“Photography changes Everything”: agli Scavi Scaligeri la mostra dedicata a Mauro Fiorese e Sergio Maria Visciano",
-    "date": "2027-01-10",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/fotografia-mauro-fiorese-sergio-maria-visciano-scavi-scaligeri-21-novembre-2026-10-gennaio-2027.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1414,34 +1470,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2027-01-26_natale_a_verona_visite_guidate_nelle_chi",
-    "title": "Natale a Verona: visite guidate nelle chiese storiche, tra arte, storia e meraviglia",
-    "date": "2027-01-26",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/natale-verona-visite-guidate-chiese-dicembre-2026-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-31_natale_a_brenzone",
-    "title": "Natale a Brenzone",
-    "date": "2027-01-31",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/mercatini-natale-brenzone-6-dicembre-2026-31-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "veronasera_2027-01-31_sentiero_dei_presepi_a_corso_di_grezzana",
     "title": "Sentiero dei presepi a Corso di Grezzana",
     "date": "2027-01-31",
@@ -1451,20 +1479,6 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/sentiero-presepi-8-dicembre-2026-31-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-31_alla_fondazione_fioroni_di_legnago_la_mo",
-    "title": "Alla Fondazione Fioroni di Legnago la mostra “Comune sentire”",
-    "date": "2027-01-31",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/mostra-arte-comune-sentire-7-novembre-2026-31-gennaio-2027.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
