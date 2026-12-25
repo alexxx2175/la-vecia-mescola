@@ -644,20 +644,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-11-28__un_natale_di_emozioni_a_lazise_col_e_pa",
-    "title": "“Un Natale di Emozioni” a Lazise, Colà e Pacengo",
-    "date": "2026-11-28",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/natale-a-lazise/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/natale-lazise-pacengo-cola-2026-2027-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-11-28_lazise_on_ice",
     "title": "Lazise On Ice",
     "date": "2026-11-28",
@@ -669,6 +655,20 @@
     "url": "https://www.cittadiverona.it/eventi/lazise-on-ice/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Lazise-On-Ice-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-11-28__un_natale_di_emozioni_a_lazise_col_e_pa",
+    "title": "“Un Natale di Emozioni” a Lazise, Colà e Pacengo",
+    "date": "2026-11-28",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-a-lazise/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/natale-lazise-pacengo-cola-2026-2027-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -697,20 +697,6 @@
     "url": "https://www.cittadiverona.it/eventi/natale-buttapietra/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/natale-a-buttapietra-600x338.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "cittadiverona_2026-12-01_calendario_dell_avvento_torna_in_piazza_",
-    "title": "Calendario dell’Avvento torna in Piazza dei Signori",
-    "date": "2026-12-01",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/calendario-avvento-torna-piazza-signori/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/calendario-avvento-piazza-dei-signori-1-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -756,20 +742,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-05_natale_a_vigasio",
-    "title": "Natale a Vigasio",
-    "date": "2026-12-05",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/natale-a-vigasio/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Natale-a-vigasio-600x338.jpg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-05_natale_a_bosco_chiesanuova",
     "title": "Natale a Bosco Chiesanuova",
     "date": "2026-12-05",
@@ -781,6 +753,20 @@
     "url": "https://www.cittadiverona.it/eventi/natale-bosco-chiesanuova/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2024/12/il-bosco-delle-fate-natale-bosco-chiesanuova-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-05_natale_a_vigasio",
+    "title": "Natale a Vigasio",
+    "date": "2026-12-05",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-a-vigasio/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Natale-a-vigasio-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -810,34 +796,6 @@
     "buy_url": null,
     "image": null,
     "category": "fiere"
-  },
-  {
-    "id": "cittadiverona_2026-12-22_piazza_santa_toscana_diventa_la_piazza_d",
-    "title": "Piazza Santa Toscana diventa “La Piazza dei Desideri”",
-    "date": "2026-12-22",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/piazza-santa-toscana-diventa-la-piazza-dei-desideri/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/piazza-dei-desideri-600x338.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-24_santa_toscana_a_verona_diventa_la_piazza",
-    "title": "Santa Toscana a Verona diventa “La piazza dei desideri”",
-    "date": "2026-12-24",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/piazza-desideri-festa-natale-22-24-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
   },
   {
     "id": "veronasera_2026-12-25_balletto_di_verona_la_bella_addormentata",
@@ -900,13 +858,13 @@
     "title": "“Pedrùs - Il respiro gelido del Baldo”",
     "date": "2026-12-26",
     "time": "",
-    "type": "Manifestazioni",
-    "venue_type": "Manifestazioni",
+    "type": "Evento",
+    "venue_type": "Evento",
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/pedrus-respiro-gelido-monte-baldo-26-dicembre-2026.html",
     "buy_url": null,
-    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/65177166020376/pedru-s-la-locandina.jpg",
+    "image": null,
     "category": "cultura"
   },
   {
@@ -952,6 +910,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-26__christmas_carols_songs_alla_dogana_vene",
+    "title": "“Christmas Carols & Songs” alla Dogana Veneta di Lazise",
+    "date": "2026-12-26",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/christmas-carols-songs/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Christmas-Carols-Songs-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-26_concerto_il_sorriso_del_natale_a_san_bon",
     "title": "Concerto “Il Sorriso del Natale” a San Bonifacio",
     "date": "2026-12-26",
@@ -984,13 +956,13 @@
     "title": "“Raffaella! Sognando la Carrà” al Teatro Nuovo di Verona",
     "date": "2026-12-27",
     "time": "",
-    "type": "Teatri",
-    "venue_type": "Teatri",
+    "type": "Evento",
+    "venue_type": "Evento",
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/raffaella-sognando-carra-teatro-nuovo-27-dicembre-2026.html",
     "buy_url": null,
-    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/53705388750399/raffaella-sognando-la-carra-2026-ufficio-stampa-coco-district.jpg",
+    "image": null,
     "category": "cultura"
   },
   {
@@ -1003,6 +975,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/sorriso-natale-concerto-teatro-centrale-26-27-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-27__schiaccianoci_per_piccole_orecchie_",
+    "title": "\"Schiaccianoci per piccole orecchie\"",
+    "date": "2026-12-27",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/schiaccianoci-piccole-orecchie-fucina-machiavelli-27-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1078,6 +1064,34 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-27_schiaccianoci_per_piccole_orecchie_",
+    "title": "Schiaccianoci “per piccole orecchie”",
+    "date": "2026-12-27",
+    "time": "",
+    "type": "Eventi per bambini",
+    "venue_type": "Eventi per bambini",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/schiaccianoci-per-piccole-orecchie/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Schiaccianoci-piccole-orecchie-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-27_natale_per_famiglie_all_astra_di_san_gio",
+    "title": "Natale per famiglie all’Astra di San Giovanni Lupatoto",
+    "date": "2026-12-27",
+    "time": "",
+    "type": "Eventi per bambini",
+    "venue_type": "Eventi per bambini",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-famiglie-astra-san-giovanni-lupatoto/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/natale-astra-cappuccetto-rosso-600x338.jpg",
+    "category": "cultura"
+  },
+  {
     "id": "cittadiverona_2026-12-27__raffaella_sognando_la_carr_al_teatro_nu",
     "title": "“Raffaella! Sognando la Carrà” al Teatro Nuovo di Verona",
     "date": "2026-12-27",
@@ -1148,6 +1162,48 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2026-12-30__pimpa_il_musical_a_pois_al_teatro_nuovo",
+    "title": "“Pimpa. Il Musical a Pois” al Teatro Nuovo di Verona",
+    "date": "2026-12-30",
+    "time": "",
+    "type": "Eventi per bambini",
+    "venue_type": "Eventi per bambini",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/pimpa-musical-pois/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/Pimpa-Il-musical-a-Pois-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-31_capodanno_in_piazza_bra_musica_e_spettac",
+    "title": "Capodanno in piazza Bra: musica e spettacolo ai piedi dell'Arena di Verona",
+    "date": "2026-12-31",
+    "time": "",
+    "type": "Disco&amp;Feste",
+    "venue_type": "Disco&amp;Feste",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/festa-capodanno-piazza-bra-31-dicembre-2026.html",
+    "buy_url": null,
+    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/36654404959868/locandina-capodanno-2026-27-a-verona-ufficio-stampa-comune-di-verona.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-31_gardaland_resort_la_grande_soir_e_di_cap",
+    "title": "Gardaland Resort: \"La Grande Soirée\" di Capodanno",
+    "date": "2026-12-31",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/gardaland-resort-grande-soiree-cena-capodanno-31-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2026-12-31_gran_capodanno_2027_al_lago_di_garda_in_",
     "title": "Gran Capodanno 2027 al Lago di Garda in Villa Cariola",
     "date": "2026-12-31",
@@ -1187,6 +1243,34 @@
     "url": "https://www.cittadiverona.it/eventi/calendario-musica-live-verona/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2023/01/crowd-at-live-concert-music-festival-2022-08-18-06-14-51-utc-scaled-e1673186395743-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-01__a_christmas_carol_musical_un_classico_i",
+    "title": "\"A Christmas Carol Musical\": un classico imperdibile al Teatro Nuovo di Verona",
+    "date": "2027-01-01",
+    "time": "",
+    "type": "Teatri",
+    "venue_type": "Teatri",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/christmas-carol-musical-teatro-nuovo-1-gennaio-2027.html",
+    "buy_url": null,
+    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/69317774827063/locandina-a-christmas-carol-musical-teatro-nuovo-verona-2026.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-01_la_musica_di_antonio_vivaldi_per_il_conc",
+    "title": "La musica di Antonio Vivaldi per il concerto di Capodanno al Teatro Centrale di San Bonifacio",
+    "date": "2027-01-01",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/concerto-capodanno-vivaldi-teatro-centrale-1-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
     "category": "cultura"
   },
   {
@@ -1316,20 +1400,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2027-01-06_natale_nel_borgo_di_malcesine_tra_magia_",
-    "title": "Natale nel borgo di Malcesine: tra magia, tradizione e solidarietà",
-    "date": "2027-01-06",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/mercatini-natale-malcesine-5-dicembre-2026-6-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2027-01-09_de_andr_la_storia_al_teatro_nuovo_di_ver",
     "title": "De André – La Storia al Teatro Nuovo di Verona",
     "date": "2027-01-09",
@@ -1442,20 +1512,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2027-01-31_natale_a_brenzone",
-    "title": "Natale a Brenzone",
-    "date": "2027-01-31",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/mercatini-natale-brenzone-6-dicembre-2026-31-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2027-02-08_marco_travaglio_al_teatro_filarmonico_co",
     "title": "Marco Travaglio al Teatro Filarmonico con “Cornuti e contenti”",
     "date": "2027-02-08",
@@ -1512,6 +1568,20 @@
     "category": "cultura"
   },
   {
+    "id": "cittadiverona_2027-05-20_ghali_all_arena_di_verona",
+    "title": "Ghali all’Arena di Verona",
+    "date": "2027-05-20",
+    "time": "",
+    "type": "Concerti",
+    "venue_type": "Concerti",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/ghali-verona/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Ghali-concerto-Arena-Verona-600x338.jpg",
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2027-05-26_verona_passione_teatro_gli_spettacoli_de",
     "title": "Verona Passione Teatro: gli spettacoli della nuova stagione amatoriale al Teatro Camploy",
     "date": "2027-05-26",
@@ -1537,20 +1607,6 @@
     "url": "https://www.cittadiverona.it/eventi/concerto-di-sting-in-arena-a-verona/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2013/07/sting-arena-di-verona-2027-600x338.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-08-30__la_forma_dello_spazio_marinella_senator",
-    "title": "“La forma dello spazio”: Marinella Senatore a Verona",
-    "date": "2027-08-30",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/la-forma-dello-spazio-arte-marinella-senatore-11-ottobre-2026-30-agosto-2027.html",
-    "buy_url": null,
-    "image": null,
     "category": "cultura"
   }
 ]
