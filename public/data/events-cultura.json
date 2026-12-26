@@ -644,20 +644,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-11-28_lazise_on_ice",
-    "title": "Lazise On Ice",
-    "date": "2026-11-28",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/lazise-on-ice/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Lazise-On-Ice-600x338.jpeg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-11-28__un_natale_di_emozioni_a_lazise_col_e_pa",
     "title": "“Un Natale di Emozioni” a Lazise, Colà e Pacengo",
     "date": "2026-11-28",
@@ -669,6 +655,20 @@
     "url": "https://www.cittadiverona.it/eventi/natale-a-lazise/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2025/12/natale-lazise-pacengo-cola-2026-2027-600x338.jpeg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-11-28_lazise_on_ice",
+    "title": "Lazise On Ice",
+    "date": "2026-11-28",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/lazise-on-ice/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/11/Lazise-On-Ice-600x338.jpeg",
     "category": "cultura"
   },
   {
@@ -742,20 +742,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-05_natale_a_bosco_chiesanuova",
-    "title": "Natale a Bosco Chiesanuova",
-    "date": "2026-12-05",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/natale-bosco-chiesanuova/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2024/12/il-bosco-delle-fate-natale-bosco-chiesanuova-600x338.jpg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-05_natale_a_vigasio",
     "title": "Natale a Vigasio",
     "date": "2026-12-05",
@@ -767,6 +753,20 @@
     "url": "https://www.cittadiverona.it/eventi/natale-a-vigasio/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Natale-a-vigasio-600x338.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "cittadiverona_2026-12-05_natale_a_bosco_chiesanuova",
+    "title": "Natale a Bosco Chiesanuova",
+    "date": "2026-12-05",
+    "time": "",
+    "type": "Natale",
+    "venue_type": "Natale",
+    "location": "Verona",
+    "source": "cittadiverona.it",
+    "url": "https://www.cittadiverona.it/eventi/natale-bosco-chiesanuova/",
+    "buy_url": null,
+    "image": "https://www.cittadiverona.it/wp-content/uploads/2024/12/il-bosco-delle-fate-natale-bosco-chiesanuova-600x338.jpg",
     "category": "cultura"
   },
   {
@@ -796,62 +796,6 @@
     "buy_url": null,
     "image": null,
     "category": "fiere"
-  },
-  {
-    "id": "veronasera_2026-12-25_balletto_di_verona_la_bella_addormentata",
-    "title": "Balletto di Verona: “La Bella Addormentata” al Teatro Nuovo",
-    "date": "2026-12-25",
-    "time": "",
-    "type": "Teatri",
-    "venue_type": "Teatri",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/balletto-verona-bella-addormentata-teatro-nuovo-25-dicembre-2026.html",
-    "buy_url": null,
-    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/61203323652555/locandina-la-bella-addormentata-2026-teatro-nuovo-verona.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-25_il_pranzo_di_natale_natale_in_collina",
-    "title": "Il pranzo di Natale - Natale in collina",
-    "date": "2026-12-25",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/pranzo-di-natale-in-collina-25-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2026-12-25_pranzo_di_natale_2026_in_villa_cariola",
-    "title": "Pranzo di Natale 2026 in Villa Cariola",
-    "date": "2026-12-25",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/pranzo-natale-villa-cariola-25-dicembre-2026.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "cittadiverona_2026-12-25_la_bella_addormentata_del_balletto_di_ve",
-    "title": "La Bella Addormentata del Balletto di Verona",
-    "date": "2026-12-25",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/la-bella-addormentata-balletto-a-verona/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2013/06/la-bella-addormentata-600x338.jpg",
-    "category": "cultura"
   },
   {
     "id": "veronasera_2026-12-26__pedr_s_il_respiro_gelido_del_baldo_",
@@ -1269,6 +1213,34 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/concerto-capodanno-vivaldi-teatro-centrale-1-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-02_a_verona_il_one_man_show_di_luca_bono_l_",
+    "title": "A Verona il one man show di Luca Bono: \"L’Illusionista\"",
+    "date": "2027-01-02",
+    "time": "",
+    "type": "Teatri",
+    "venue_type": "Teatri",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/luca-bono-illusionista-teatro-nuovo-2-gennaio-2027.html",
+    "buy_url": null,
+    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/14121424905610/luca-bono-foto-paolo-ranzani-via-ufficio-stampa-e-comunicazione-muvix-europa-luca-bono.jpg",
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-02_natale_al_centro_proiezione_del_film_d_a",
+    "title": "Natale al centro: proiezione del film d’animazione “La bella e la bestia”",
+    "date": "2027-01-02",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/natale-al-centro-film-animazione-la-bella-e-la-bestia-2-gennaio-2027.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
