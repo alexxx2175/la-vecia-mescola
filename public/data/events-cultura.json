@@ -714,20 +714,6 @@
     "category": "cultura"
   },
   {
-    "id": "cittadiverona_2026-12-05_natale_a_vigasio",
-    "title": "Natale a Vigasio",
-    "date": "2026-12-05",
-    "time": "",
-    "type": "Natale",
-    "venue_type": "Natale",
-    "location": "Verona",
-    "source": "cittadiverona.it",
-    "url": "https://www.cittadiverona.it/eventi/natale-a-vigasio/",
-    "buy_url": null,
-    "image": "https://www.cittadiverona.it/wp-content/uploads/2026/12/Natale-a-vigasio-600x338.jpg",
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2026-12-05_natale_a_bosco_chiesanuova",
     "title": "Natale a Bosco Chiesanuova",
     "date": "2026-12-05",
@@ -812,6 +798,20 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2026-12-31_san_giovanni_lupatoto_festeggia_il_capod",
+    "title": "San Giovanni Lupatoto festeggia il Capodanno in piazza Zinelli con Radio Studio Più in diretta nazionale",
+    "date": "2026-12-31",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/festa-capodanno-piazza-zinelli-radio-studio-piu-31-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2026-12-31_gardaland_resort_la_grande_soir_e_di_cap",
     "title": "Gardaland Resort: \"La Grande Soirée\" di Capodanno",
     "date": "2026-12-31",
@@ -821,6 +821,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/gardaland-resort-grande-soiree-cena-capodanno-31-dicembre-2026.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2026-12-31__il_paese_dei_campanelli_per_il_capodann",
+    "title": "\"Il Paese dei Campanelli\" per il Capodanno al Teatro Salieri",
+    "date": "2026-12-31",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/paese-campanelli-teatro-salieri-31-dicembre-2026.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -872,13 +886,27 @@
     "title": "\"A Christmas Carol Musical\": un classico imperdibile al Teatro Nuovo di Verona",
     "date": "2027-01-01",
     "time": "",
-    "type": "Teatri",
-    "venue_type": "Teatri",
+    "type": "Evento",
+    "venue_type": "Evento",
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/christmas-carol-musical-teatro-nuovo-1-gennaio-2027.html",
     "buy_url": null,
-    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/69317774827063/locandina-a-christmas-carol-musical-teatro-nuovo-verona-2026.jpg",
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-01_san_bonifacio_inaugura_il_2027_con_la_gr",
+    "title": "San Bonifacio inaugura il 2027 con la grande musica di Antonio Vivaldi",
+    "date": "2027-01-01",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/ensemble-fucina-harmonica-concerto-1-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
     "category": "cultura"
   },
   {
@@ -891,6 +919,20 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/concerto-capodanno-vivaldi-teatro-centrale-1-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-01_concerto_di_capodanno_al_teatro_ristori_",
+    "title": "Concerto di Capodanno al Teatro Ristori con I Virtuosi Italiani",
+    "date": "2027-01-01",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/concerto-capodanno-teatro-ristori-virtuosi-italiani-1-gennaio-2027.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -921,6 +963,20 @@
     "url": "https://www.veronasera.it/eventi/natale-al-centro-film-animazione-la-bella-e-la-bestia-2-gennaio-2027.html",
     "buy_url": null,
     "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-03_verona_antiquaria_festeggia_il_nuovo_ann",
+    "title": "Verona Antiquaria festeggia il nuovo anno a San Zeno tra vintage, antiquariato, modernariato e collezionismo",
+    "date": "2027-01-03",
+    "time": "",
+    "type": "Mercatini",
+    "venue_type": "Mercatini",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/verona-antiquaria-san-zeno-mercatino-3-gennaio-2027.html",
+    "buy_url": null,
+    "image": "https://citynews-veronasera.stgy.ovh/~media/horizontal-mid/61544769293483/verona-antiquaria-4-2.jpeg",
     "category": "cultura"
   },
   {
@@ -1036,6 +1092,48 @@
     "category": "cultura"
   },
   {
+    "id": "veronasera_2027-01-06_la_festa_della_befana_a_verona",
+    "title": "La Festa della Befana a Verona",
+    "date": "2027-01-06",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/festa-befana-spettacolo-6-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-06_campo_il_borgo_dei_presepi_il_6_gennaio_",
+    "title": "Campo, il borgo dei presepi: il 6 gennaio un’escursione guidata sopra il Lago di Garda",
+    "date": "2027-01-06",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/campo-borgo-dei-presepi-6-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
+    "id": "veronasera_2027-01-06_giotto_a_natale_i_colori_e_la_luce",
+    "title": "Giotto a Natale: i colori e la luce",
+    "date": "2027-01-06",
+    "time": "",
+    "type": "Evento",
+    "venue_type": "Evento",
+    "location": "Verona",
+    "source": "veronasera.it",
+    "url": "https://www.veronasera.it/eventi/giotto-natale-visita-padova-6-gennaio-2027.html",
+    "buy_url": null,
+    "image": null,
+    "category": "cultura"
+  },
+  {
     "id": "veronasera_2027-01-06_i_mercatini_di_natale_a_lazise_atmosfere",
     "title": "I Mercatini di Natale a Lazise: atmosfere magiche sul Lago di Garda",
     "date": "2027-01-06",
@@ -1148,48 +1246,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2027-01-06_natale_nel_borgo_di_malcesine_tra_magia_",
-    "title": "Natale nel borgo di Malcesine: tra magia, tradizione e solidarietà",
-    "date": "2027-01-06",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/mercatini-natale-malcesine-5-dicembre-2026-6-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-06__il_bosco_delle_fate_tornano_i_mercatini",
-    "title": "\"Il Bosco delle Fate\", tornano i mercatini di Natale della Lessinia a Bosco Chiesanuova",
-    "date": "2027-01-06",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/bosco-fate-mercatini-natale-bosco-chiesanuova-5-dicembre-2026-6-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-06_il_natale_a_isola_della_scala",
-    "title": "Il Natale a Isola della Scala",
-    "date": "2027-01-06",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/mercatini-natale-isola-della-scala-6-dicembre-2026-6-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "cittadiverona_2027-01-09_de_andr_la_storia_al_teatro_nuovo_di_ver",
     "title": "De André – La Storia al Teatro Nuovo di Verona",
     "date": "2027-01-09",
@@ -1213,20 +1269,6 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/mercatini-natale-favola-san-bonifacio-20-novembre-2026-10-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-10__photography_changes_everything_agli_sca",
-    "title": "“Photography changes Everything”: agli Scavi Scaligeri la mostra dedicata a Mauro Fiorese e Sergio Maria Visciano",
-    "date": "2027-01-10",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/fotografia-mauro-fiorese-sergio-maria-visciano-scavi-scaligeri-21-novembre-2026-10-gennaio-2027.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1302,20 +1344,6 @@
     "category": "cultura"
   },
   {
-    "id": "veronasera_2027-01-26_natale_a_verona_visite_guidate_nelle_chi",
-    "title": "Natale a Verona: visite guidate nelle chiese storiche, tra arte, storia e meraviglia",
-    "date": "2027-01-26",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/natale-verona-visite-guidate-chiese-dicembre-2026-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
     "id": "veronasera_2027-01-31_sentiero_dei_presepi_a_corso_di_grezzana",
     "title": "Sentiero dei presepi a Corso di Grezzana",
     "date": "2027-01-31",
@@ -1325,20 +1353,6 @@
     "location": "Verona",
     "source": "veronasera.it",
     "url": "https://www.veronasera.it/eventi/sentiero-presepi-8-dicembre-2026-31-gennaio-2027.html",
-    "buy_url": null,
-    "image": null,
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-01-31_natale_a_brenzone",
-    "title": "Natale a Brenzone",
-    "date": "2027-01-31",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/mercatini-natale-brenzone-6-dicembre-2026-31-gennaio-2027.html",
     "buy_url": null,
     "image": null,
     "category": "cultura"
@@ -1439,20 +1453,6 @@
     "url": "https://www.cittadiverona.it/eventi/concerto-di-sting-in-arena-a-verona/",
     "buy_url": null,
     "image": "https://www.cittadiverona.it/wp-content/uploads/2013/07/sting-arena-di-verona-2027-600x338.jpg",
-    "category": "cultura"
-  },
-  {
-    "id": "veronasera_2027-08-30__la_forma_dello_spazio_marinella_senator",
-    "title": "“La forma dello spazio”: Marinella Senatore a Verona",
-    "date": "2027-08-30",
-    "time": "",
-    "type": "Evento",
-    "venue_type": "Evento",
-    "location": "Verona",
-    "source": "veronasera.it",
-    "url": "https://www.veronasera.it/eventi/la-forma-dello-spazio-arte-marinella-senatore-11-ottobre-2026-30-agosto-2027.html",
-    "buy_url": null,
-    "image": null,
     "category": "cultura"
   }
 ]
